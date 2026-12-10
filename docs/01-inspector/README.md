@@ -1,5 +1,7 @@
 # Day 1 · AI Dataset Inspector
 
+[Daily workbook](WORKBOOK.md)
+
 Estimate the quality and shape of a CSV before writing model code. Budget 3–4 hours. Spend the first hour on parsing and profiling, the second on the CLI and tests, and the remainder on the exercises.
 
 ```mermaid

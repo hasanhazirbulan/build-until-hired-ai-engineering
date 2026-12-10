@@ -1,5 +1,7 @@
 # Day 2 · Dataset Validation Engine
 
+[Daily workbook](WORKBOOK.md)
+
 Turn observations from Day 1 into a repeatable data contract. Budget 4–5 hours. Start with schema and column checks, implement the row checks, then verify error reports and CLI exit codes.
 
 ```mermaid

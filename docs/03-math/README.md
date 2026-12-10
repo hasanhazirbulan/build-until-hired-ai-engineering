@@ -1,5 +1,7 @@
 # Day 3 · Mathematical Operations Library
 
+[Daily workbook](WORKBOOK.md)
+
 Build the numerical primitives behind feature scaling and similarity search. Budget 4–5 hours. Work the equations by hand, verify them against the implementation, and test degenerate inputs before moving on.
 
 ```mermaid

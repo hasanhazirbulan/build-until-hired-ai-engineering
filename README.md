@@ -2,11 +2,11 @@
 
 Three Python projects that take a dataset from exploratory profiling to validation and feature preparation. All sample data is synthetic. Python 3.10+ is required, with no third-party dependencies.
 
-| Day | Project | Practice |
-| --- | --- | --- |
-| 1 | [AI Dataset Inspector](docs/01-inspector/README.md) | Profile a CSV and quantify target imbalance |
-| 2 | [Dataset Validation Engine](docs/02-validation/README.md) | Enforce a JSON data contract and report every violation |
-| 3 | [Mathematical Operations Library](docs/03-math/README.md) | Implement statistics, scaling, distances, and similarity |
+| Day | Project | Practice | Workbook |
+| --- | --- | --- | --- |
+| 1 | [AI Dataset Inspector](docs/01-inspector/README.md) | Profile a CSV and quantify target imbalance | [Day 1 workbook](docs/01-inspector/WORKBOOK.md) |
+| 2 | [Dataset Validation Engine](docs/02-validation/README.md) | Enforce a JSON data contract and report every violation | [Day 2 workbook](docs/02-validation/WORKBOOK.md) |
+| 3 | [Mathematical Operations Library](docs/03-math/README.md) | Implement statistics, scaling, distances, and similarity | [Day 3 workbook](docs/03-math/WORKBOOK.md) |
 
 Each guide includes a Mermaid diagram, a worked example, and links to exercises, explained solutions, and interview questions.
 
