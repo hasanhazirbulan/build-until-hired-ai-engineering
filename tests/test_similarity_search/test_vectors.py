@@ -7,7 +7,7 @@ import unittest
 
 from ai_engineering.search import search_csv
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 DEMO = ROOT / "examples" / "vectors.csv"
 
 

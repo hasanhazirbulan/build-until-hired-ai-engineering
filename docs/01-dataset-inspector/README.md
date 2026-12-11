@@ -32,3 +32,19 @@ The teaching implementation retains rows in memory. For a large file, accumulate
 ## Check your work
 
 Run the CLI with an absent target and confirm it returns exit code 2. Inspect the invalid fixture and find the one duplicated row. Continue with [exercises](EXERCISES.md), [explained solutions](SOLUTIONS.md), and [interview questions](INTERVIEW.md). The next project turns these exploratory observations into [explicit validation rules](../02-validation/README.md).
+
+## Worked example in the chart
+
+![Missing cells by column and observed churn counts](images/dataset-profile.svg)
+
+Income is missing in 1 of 4 records. The majority label represents 3 of 4 observed labels, giving a 75% majority baseline on this fixture.
+
+## Study guides
+
+- [Theory](THEORY.md)
+- [Research questions and references](RESEARCH.md)
+- [Architecture](ARCHITECTURE.md)
+- [Implementation walkthrough](IMPLEMENTATION.md)
+- [Testing guide](TESTING.md)
+- [Common mistakes](COMMON_MISTAKES.md)
+- [Daily assessment](DAILY_ASSESSMENT.md)

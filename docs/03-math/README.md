@@ -34,4 +34,20 @@ python3 -c 'from ai_engineering.maths import cosine, dot, euclidean; print(dot([
 
 For supervised learning, compute scaling parameters on the training split and apply the same parameters to validation and test splits. This library's one-shot scalers fit and transform their input in a single call. Keep separate fitted parameters when integrating the formulas into a training pipeline.
 
-Continue with [exercises](EXERCISES.md), [explained solutions](SOLUTIONS.md), and [interview questions](INTERVIEW.md). Dot product, Euclidean distance, and cosine similarity carry forward to the [Day 4 Similarity Search Engine](../04-search/README.md).
+Continue with [exercises](EXERCISES.md), [explained solutions](SOLUTIONS.md), and [interview questions](INTERVIEW.md). Dot product, Euclidean distance, and cosine similarity carry forward to the [Day 4 Similarity Search Engine](../04-similarity-search/README.md).
+
+## Worked example in the chart
+
+![Raw, min–max scaled, and z-score values for the same feature](images/feature-scaling.svg)
+
+For values 10, 20, and 30, min–max maps the endpoints to 0 and 1. Z-score centers the middle value at 0 and places the ends about 1.225 standard deviations from the mean.
+
+## Study guides
+
+- [Theory](THEORY.md)
+- [Research questions and references](RESEARCH.md)
+- [Architecture](ARCHITECTURE.md)
+- [Implementation walkthrough](IMPLEMENTATION.md)
+- [Testing guide](TESTING.md)
+- [Common mistakes](COMMON_MISTAKES.md)
+- [Daily assessment](DAILY_ASSESSMENT.md)

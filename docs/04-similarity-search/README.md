@@ -34,3 +34,27 @@ The query and `aligned = [5, 0]` point in the same direction. The point `near = 
 [The search module](../../ai_engineering/search.py) converts the query to a finite vector, then scores each row with the metric selected from [Day 3](../03-math/README.md). For cosine it uses the negative score as the ranking key, letting both metrics use the same ascending selection. The original score is returned. For n rows with d coordinates, scoring visits all n × d coordinates. For a small k, heap-based selection retains k ranking entries and takes up to O(n log(k + 1)) ranking work. The CSV loader still materializes the dataset and ID uniqueness uses an additional set.
 
 Continue with the [workbook](WORKBOOK.md), [exercises](EXERCISES.md), [explained solutions](SOLUTIONS.md), and [interview questions](INTERVIEW.md).
+
+## Worked example in the chart
+
+![Exact cosine and Euclidean rankings for one query](images/metric-rankings.svg)
+
+Each panel puts its best match at the top. The same query ranks aligned first by cosine and near first by Euclidean distance. The score axes have different units.
+
+## Banking document demo
+
+```bash
+python3 -m examples.similarity_search_demo
+```
+
+The demo uses synthetic banking documents, a count-vector vocabulary, and one labeled recall check.
+
+## Study guides
+
+- [Theory](THEORY.md)
+- [Research questions and references](RESEARCH.md)
+- [Architecture](ARCHITECTURE.md)
+- [Implementation walkthrough](IMPLEMENTATION.md)
+- [Testing guide](TESTING.md)
+- [Common mistakes](COMMON_MISTAKES.md)
+- [Daily assessment](DAILY_ASSESSMENT.md)

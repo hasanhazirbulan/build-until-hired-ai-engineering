@@ -1,0 +1,6 @@
+[
+  {"id": "card-freeze", "text": "Freeze a lost debit card immediately from card settings."},
+  {"id": "card-replace", "text": "Request a replacement debit card after reporting a lost card."},
+  {"id": "transfer", "text": "A bank transfer sends money to another account using an IBAN."},
+  {"id": "savings", "text": "A savings account earns interest on the account balance."}
+]

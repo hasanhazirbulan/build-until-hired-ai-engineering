@@ -38,3 +38,19 @@ Optional blank cells skip the value checks. Header issues have `row: null`. Cell
 ## Check your work
 
 Enable `allow_extra`, add a new header with one value per row, and rerun validation. Check that invalid values in existing columns still produce issues. Continue with [exercises](EXERCISES.md), [explained solutions](SOLUTIONS.md), and [interview questions](INTERVIEW.md). Day 3 applies [feature transformations](../03-math/README.md) to validated numeric columns.
+
+## Worked example in the chart
+
+![Counts of contract issues by validation rule](images/validation-errors.svg)
+
+The invalid sample produces nine issues. Repeated IDs, blank required labels, and negative incomes each contribute multiple issues.
+
+## Study guides
+
+- [Theory](THEORY.md)
+- [Research questions and references](RESEARCH.md)
+- [Architecture](ARCHITECTURE.md)
+- [Implementation walkthrough](IMPLEMENTATION.md)
+- [Testing guide](TESTING.md)
+- [Common mistakes](COMMON_MISTAKES.md)
+- [Daily assessment](DAILY_ASSESSMENT.md)
