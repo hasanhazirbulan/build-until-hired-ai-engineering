@@ -1,4 +1,4 @@
-"""CLI for dataset profiling, validation and numerical demonstrations."""
+"""CLI for dataset profiling, validation and numerical operations and vector search."""
 import argparse
 import csv
 import json
@@ -6,6 +6,7 @@ import sys
 
 from . import maths
 from .inspector import inspect_csv
+from .search import METRICS, search_csv
 from .validation import validate_csv
 
 
@@ -24,6 +25,11 @@ def main(argv=None):
     validator.add_argument("schema")
     math = commands.add_parser("math")
     math.add_argument("values", nargs="+", type=float)
+    search = commands.add_parser("search")
+    search.add_argument("csv")
+    search.add_argument("query", nargs="+", type=float)
+    search.add_argument("--k", type=int, default=5)
+    search.add_argument("--metric", choices=METRICS, default="cosine")
     args = parser.parse_args(argv)
     status = 0
     try:
@@ -34,6 +40,8 @@ def main(argv=None):
                 schema = json.load(stream, parse_constant=reject_constant)
             report = validate_csv(args.csv, schema)
             status = 0 if report["valid"] else 1
+        elif args.command == "search":
+            report = search_csv(args.csv, args.query, k=args.k, metric=args.metric)
         else:
             report = {name: getattr(maths, name)(args.values)
                       for name in ("mean", "variance", "stddev", "zscore", "minmax")}

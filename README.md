@@ -1,12 +1,13 @@
 # Build Until Hired — AI Engineer Edition
 
-Three Python projects that take a dataset from exploratory profiling to validation and feature preparation. All sample data is synthetic. Python 3.10+ is required, with no third-party dependencies.
+Four Python projects that take a dataset from exploratory profiling to validation and feature preparation. All sample data is synthetic. Python 3.10+ is required, with no third-party dependencies.
 
 | Day | Project | Practice | Workbook |
 | --- | --- | --- | --- |
 | 1 | [AI Dataset Inspector](docs/01-inspector/README.md) | Profile a CSV and quantify target imbalance | [Day 1 workbook](docs/01-inspector/WORKBOOK.md) |
 | 2 | [Dataset Validation Engine](docs/02-validation/README.md) | Enforce a JSON data contract and report every violation | [Day 2 workbook](docs/02-validation/WORKBOOK.md) |
 | 3 | [Mathematical Operations Library](docs/03-math/README.md) | Implement statistics, scaling, distances, and similarity | [Day 3 workbook](docs/03-math/WORKBOOK.md) |
+| 4 | [Similarity Search Engine](docs/04-search/README.md) | Rank vectors by cosine similarity or Euclidean distance | [Day 4 workbook](docs/04-search/WORKBOOK.md) |
 
 Each guide includes a Mermaid diagram, a worked example, and links to exercises, explained solutions, and interview questions.
 
@@ -14,6 +15,7 @@ Each guide includes a Mermaid diagram, a worked example, and links to exercises,
 python3 -m ai_engineering inspect examples/customers.csv --target churn
 python3 -m ai_engineering validate examples/customers.csv examples/customers.schema.json
 python3 -m ai_engineering math 1 2 3
+python3 -m ai_engineering search examples/vectors.csv 1 0 --k 2
 python3 -m unittest discover -s tests -v
 ```
 

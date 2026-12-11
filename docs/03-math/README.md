@@ -34,4 +34,4 @@ python3 -c 'from ai_engineering.maths import cosine, dot, euclidean; print(dot([
 
 For supervised learning, compute scaling parameters on the training split and apply the same parameters to validation and test splits. This library's one-shot scalers fit and transform their input in a single call. Keep separate fitted parameters when integrating the formulas into a training pipeline.
 
-Continue with [exercises](EXERCISES.md), [explained solutions](SOLUTIONS.md), and [interview questions](INTERVIEW.md). Dot product, Euclidean distance, and cosine similarity carry forward to similarity search.
+Continue with [exercises](EXERCISES.md), [explained solutions](SOLUTIONS.md), and [interview questions](INTERVIEW.md). Dot product, Euclidean distance, and cosine similarity carry forward to the [Day 4 Similarity Search Engine](../04-search/README.md).
