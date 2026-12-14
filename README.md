@@ -8,6 +8,9 @@ Python projects for dataset profiling, validation, vector retrieval, and a local
 | 2 | [Dataset Validation Engine](docs/02-validation/README.md) | Enforce a JSON data contract and report every violation | [Day 2 workbook](docs/02-validation/WORKBOOK.md) |
 | 3 | [Mathematical Operations Library](docs/03-math/README.md) | Implement statistics, scaling, distances, and similarity | [Day 3 workbook](docs/03-math/WORKBOOK.md) |
 | 4 | [Similarity Search Engine](docs/04-similarity-search/README.md) | Rank vectors by cosine similarity or Euclidean distance | [Day 4 workbook](docs/04-similarity-search/WORKBOOK.md) |
+| 5 | Asynchronous Data Collector | Pending | — |
+| 6 | AI Utility Testing Framework | Pending | — |
+| 7 | [Dataset Management API](docs/07-dataset-management-api/README.md) | Upload, profile, validate, and search stored datasets | [Day 7 workbook](docs/07-dataset-management-api/WORKBOOK.md) |
 
 The Day 01–04 guides each include a chart generated from the project examples, a Mermaid diagram, and guides for theory, research, implementation, testing, common mistakes, and daily assessment. Exercises, explained solutions, interview questions, and workbooks are linked from each daily README.
 
@@ -24,7 +27,7 @@ python3 -m unittest discover -s tests -v
 
 The CLI writes JSON to stdout. Exit code `0` means success, `1` means a readable dataset failed validation, and `2` means the command could not complete. Error diagnostics go to stderr. GitHub Actions runs the same test suite against Python 3.10, 3.12, and 3.14 on pushes and pull requests.
 
-## Day 07 · Dataset Management API
+## Run the Dataset Management API
 
 [Quickstart and learning materials](docs/07-dataset-management-api/README.md)
 

@@ -2,6 +2,25 @@
 
 Upload a CSV once, then profile its columns, test a data contract, or rank its numeric rows through an HTTP API. SQLite stores metadata and the local filesystem stores CSV bytes. The original Day 01–04 CLI remains available.
 
+## Follow a dataset through the API
+
+```mermaid
+sequenceDiagram
+    participant Client
+    participant API as Dataset API
+    participant Files as CSV storage
+    participant DB as SQLite
+    Client->>API: POST /datasets with a CSV
+    API->>Files: Stage and publish validated CSV
+    API->>DB: Store dataset metadata
+    API-->>Client: 201 and Location
+    Client->>API: GET dataset profile
+    API->>Files: Read stored CSV
+    API-->>Client: 200 and column profile
+```
+
+Upload produces a dataset ID. Use that ID to profile one CSV, check its contract, or search its vectors without uploading the same file again. See the [storage architecture](ARCHITECTURE.md) for cleanup and consistency details.
+
 ## Run locally
 
 From the repository root with Python 3.10 or newer:
@@ -28,11 +47,13 @@ Open [interactive OpenAPI docs](http://127.0.0.1:8000/docs). Set `DATASET_API_ST
 
 ```bash
 curl -i -F file=@examples/vectors.csv http://127.0.0.1:8000/datasets
-# Copy the UUID from the response into ID before running these commands.
+# Set ID to the UUID returned for vectors.csv.
 curl "http://127.0.0.1:8000/datasets/${ID}/profile?target=id"
 curl -H 'Content-Type: application/json' \
   -d '{"query":[1,0],"k":2,"metric":"cosine"}' \
   "http://127.0.0.1:8000/datasets/${ID}/search"
+curl -i -F file=@examples/customers.csv http://127.0.0.1:8000/datasets
+# Set CUSTOMERS_ID to the UUID returned for customers.csv.
 curl -H 'Content-Type: application/json' \
   -d @examples/customers.schema.json \
   "http://127.0.0.1:8000/datasets/${CUSTOMERS_ID}/validate"
@@ -42,4 +63,10 @@ The upload response includes `id`, `filename`, `size_bytes`, `row_count`, `colum
 
 ## Study path
 
-[Theory](THEORY.md) · [Research](RESEARCH.md) · [Architecture](ARCHITECTURE.md) · [Implementation](IMPLEMENTATION.md) · [Testing](TESTING.md) · [Exercises](EXERCISES.md) · [Solutions](SOLUTIONS.md) · [Interview](INTERVIEW.md) · [Common mistakes](COMMON_MISTAKES.md) · [Weekly assessment](WEEKLY_ASSESSMENT.md) · [Agent tool contracts](TOOLS.md)
+| Stage | Reading |
+| --- | --- |
+| Plan and understand | [Workbook](WORKBOOK.md), [Theory](THEORY.md), [Research](RESEARCH.md) |
+| Trace the implementation | [Architecture](ARCHITECTURE.md), [Implementation](IMPLEMENTATION.md), [Testing](TESTING.md) |
+| Practice | [Exercises](EXERCISES.md), [Solutions](SOLUTIONS.md), [Common mistakes](COMMON_MISTAKES.md) |
+| Assess and explain | [Daily assessment](DAILY_ASSESSMENT.md), [Weekly assessment](WEEKLY_ASSESSMENT.md), [Interview](INTERVIEW.md) |
+| Explore the extension | [Proposed agent tool contracts](TOOLS.md) |

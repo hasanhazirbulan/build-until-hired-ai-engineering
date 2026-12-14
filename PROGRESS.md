@@ -8,10 +8,9 @@ This page tracks what's implemented in the repository. Use each daily assessment
 | 2 | [JSON contract validator and visual lesson](docs/02-validation/README.md) | Nine fixture issues mapped to rules and data rows |
 | 3 | [Statistics and vector operations with visual lesson](docs/03-math/README.md) | Hand-calculated variance and scaling checked against CLI output |
 | 4 | [Exact numeric retrieval and banking-text demo](docs/04-similarity-search/README.md) | Metric comparison and recall for a labeled query |
-
 | 5 | Pending. No asynchronous collector found on `main` | Demonstrate bounded concurrency and retry behavior |
 | 6 | Pending. No dedicated testing framework found on `main` | Demonstrate a reusable test harness for AI utilities |
-| 7 | [Dataset Management API](docs/07-dataset-management-api/README.md) | Record requests, predict metric rankings, and verify persistence |
+| 7 | [Dataset Management API](docs/07-dataset-management-api/README.md) | Record requests, predict metric rankings, and verify persistence in the [daily assessment](docs/07-dataset-management-api/DAILY_ASSESSMENT.md) |
 
 ## Implementation evidence
 
