@@ -8,8 +8,8 @@ Python projects for dataset profiling, validation, vector retrieval, and a local
 | 2 | [Dataset Validation Engine](docs/02-validation/README.md) | Enforce a JSON data contract and report every violation | [Day 2 workbook](docs/02-validation/WORKBOOK.md) |
 | 3 | [Mathematical Operations Library](docs/03-math/README.md) | Implement statistics, scaling, distances, and similarity | [Day 3 workbook](docs/03-math/WORKBOOK.md) |
 | 4 | [Similarity Search Engine](docs/04-similarity-search/README.md) | Rank vectors by cosine similarity or Euclidean distance | [Day 4 workbook](docs/04-similarity-search/WORKBOOK.md) |
-| 5 | Asynchronous Data Collector | Pending | — |
-| 6 | AI Utility Testing Framework | Pending | — |
+| 5 | [Asynchronous Data Collector](docs/05-asynchronous-data-collector/README.md) | Collect JSON with bounded concurrency and retries | [Day 5 workbook](docs/05-asynchronous-data-collector/WORKBOOK.md) |
+| 6 | [AI Utility Testing Framework](docs/06-ai-utility-testing-framework/README.md) | Run reusable deterministic regression cases | [Day 6 workbook](docs/06-ai-utility-testing-framework/WORKBOOK.md) |
 | 7 | [Dataset Management API](docs/07-dataset-management-api/README.md) | Upload, profile, validate, and search stored datasets | [Day 7 workbook](docs/07-dataset-management-api/WORKBOOK.md) |
 
 The Day 01–04 guides each include a chart generated from the project examples, a Mermaid diagram, and guides for theory, research, implementation, testing, common mistakes, and daily assessment. Exercises, explained solutions, interview questions, and workbooks are linked from each daily README.
@@ -22,6 +22,8 @@ python3 -m ai_engineering validate examples/customers.csv examples/customers.sch
 python3 -m ai_engineering math 1 2 3
 python3 -m ai_engineering search examples/vectors.csv 1 0 --k 2
 python3 -m examples.similarity_search_demo
+python3 -m examples.async_collector_demo
+python3 -m ai_engineering.testing
 python3 -m unittest discover -s tests -v
 ```
 
@@ -37,4 +39,4 @@ python -m uvicorn ai_engineering.api.main:app
 python -m pytest tests/api -q
 ```
 
-Explore the API at [localhost:8000/docs](http://127.0.0.1:8000/docs). Days 05 and 06 are pending. See the [progress log](PROGRESS.md) for verification and limitations.
+Explore the API at [localhost:8000/docs](http://127.0.0.1:8000/docs). See the [progress log](PROGRESS.md) for verification and limitations.

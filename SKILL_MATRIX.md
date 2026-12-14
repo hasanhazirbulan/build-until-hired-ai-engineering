@@ -9,6 +9,8 @@ Use the evidence column to judge each skill after completing the relevant assess
 | Statistics, scaling, and vector math | [Day 3](docs/03-math/DAILY_ASSESSMENT.md) | Derive variance and scaling and explain constant-vector policies |
 | Top-k retrieval and lexical vectorization | [Day 4](docs/04-similarity-search/DAILY_ASSESSMENT.md) | Predict metric rankings and explain the shared vocabulary |
 | Retrieval evaluation | [Day 4](docs/04-similarity-search/DAILY_ASSESSMENT.md) | Derive recall at k from ranked IDs and known relevance labels |
+| Asynchronous data collection | [Day 5](docs/05-asynchronous-data-collector/DAILY_ASSESSMENT.md) | Demonstrate bounded concurrency, retry classification, and stable ordering |
+| Utility regression testing | [Day 6](docs/06-ai-utility-testing-framework/DAILY_ASSESSMENT.md) | Demonstrate tolerant comparisons, typed exceptions, and failure reporting |
 | HTTP APIs and dependency injection | [Day 7](docs/07-dataset-management-api/DAILY_ASSESSMENT.md) | Explain response status choices and wire isolated repositories through the app factory |
 | SQLite and file lifecycle | [Day 7](docs/07-dataset-management-api/DAILY_ASSESSMENT.md) | Demonstrate persistence, cleanup, SQL value binding and a crash window |
 | API integration testing | [Day 7](docs/07-dataset-management-api/TESTING.md) | Show real HTTP cases with stable fixtures and explain the temporary storage boundary |

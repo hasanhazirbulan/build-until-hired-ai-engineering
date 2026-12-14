@@ -8,15 +8,15 @@ This page tracks what's implemented in the repository. Use each daily assessment
 | 2 | [JSON contract validator and visual lesson](docs/02-validation/README.md) | Nine fixture issues mapped to rules and data rows |
 | 3 | [Statistics and vector operations with visual lesson](docs/03-math/README.md) | Hand-calculated variance and scaling checked against CLI output |
 | 4 | [Exact numeric retrieval and banking-text demo](docs/04-similarity-search/README.md) | Metric comparison and recall for a labeled query |
-| 5 | Pending. No asynchronous collector found on `main` | Demonstrate bounded concurrency and retry behavior |
-| 6 | Pending. No dedicated testing framework found on `main` | Demonstrate a reusable test harness for AI utilities |
+| 5 | [Asynchronous Data Collector](docs/05-asynchronous-data-collector/README.md) | Demonstrate bounded concurrency and retry behavior |
+| 6 | [AI Utility Testing Framework](docs/06-ai-utility-testing-framework/README.md) | Demonstrate a reusable test harness for AI utilities |
 | 7 | [Dataset Management API](docs/07-dataset-management-api/README.md) | Record requests, predict metric rankings, and verify persistence in the [daily assessment](docs/07-dataset-management-api/DAILY_ASSESSMENT.md) |
 
 ## Implementation evidence
 
 - Days 01–04 existing unittest suite passed all 23 tests during Day 07 work.
 - Day 07 modules and integration tests compiled locally. The API test dependencies could not be installed locally because PyPI DNS resolution failed. The [GitHub Actions run](https://github.com/hasanhazirbulan/build-until-hired-ai-engineering/actions/runs/49298126543) passed 31 API cases on Python 3.12 and all 23 legacy tests on each of Python 3.10, 3.12, and 3.14.
-- Days 05–06 have no implementation on the audited branch. The existing unittest suite remains in place as regression coverage.
+- Days 05–06 add nine unittest cases. All 32 standard-library tests passed locally, and both new demos ran successfully.
 - Day 07 assumes one local worker. Authentication, multipart ingress limits and crash reconciliation are pending. See the [implementation notes](docs/07-dataset-management-api/IMPLEMENTATION.md).
 
 Personal practice is tracked through the assessments. No personal completion was inferred from generated code or automated tests.
