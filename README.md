@@ -1,6 +1,6 @@
 # Build Until Hired — AI Engineer Edition
 
-Four Python projects that take a dataset from exploratory profiling to validation and feature preparation. All sample data is synthetic. Python 3.10+ is required, with no third-party dependencies.
+Python projects for dataset profiling, validation, vector retrieval, and a local dataset management API. All sample data is synthetic. The Day 01–04 CLI uses the Python 3.10+ standard library.
 
 | Day | Project | Practice | Workbook |
 | --- | --- | --- | --- |
@@ -9,7 +9,7 @@ Four Python projects that take a dataset from exploratory profiling to validatio
 | 3 | [Mathematical Operations Library](docs/03-math/README.md) | Implement statistics, scaling, distances, and similarity | [Day 3 workbook](docs/03-math/WORKBOOK.md) |
 | 4 | [Similarity Search Engine](docs/04-similarity-search/README.md) | Rank vectors by cosine similarity or Euclidean distance | [Day 4 workbook](docs/04-similarity-search/WORKBOOK.md) |
 
-Each day includes a chart generated from the project examples, a Mermaid diagram, and guides for theory, research, implementation, testing, common mistakes, and daily assessment. Exercises, explained solutions, interview questions, and workbooks are linked from each daily README.
+The Day 01–04 guides each include a chart generated from the project examples, a Mermaid diagram, and guides for theory, research, implementation, testing, common mistakes, and daily assessment. Exercises, explained solutions, interview questions, and workbooks are linked from each daily README.
 
 [Project progress](PROGRESS.md) · [Skill matrix](SKILL_MATRIX.md)
 
@@ -23,3 +23,15 @@ python3 -m unittest discover -s tests -v
 ```
 
 The CLI writes JSON to stdout. Exit code `0` means success, `1` means a readable dataset failed validation, and `2` means the command could not complete. Error diagnostics go to stderr. GitHub Actions runs the same test suite against Python 3.10, 3.12, and 3.14 on pushes and pull requests.
+
+## Day 07 · Dataset Management API
+
+[Quickstart and learning materials](docs/07-dataset-management-api/README.md)
+
+```bash
+python -m pip install -r requirements-test.txt
+python -m uvicorn ai_engineering.api.main:app
+python -m pytest tests/api -q
+```
+
+Explore the API at [localhost:8000/docs](http://127.0.0.1:8000/docs). Days 05 and 06 are pending. See the [progress log](PROGRESS.md) for verification and limitations.

@@ -9,4 +9,17 @@ This page tracks what's implemented in the repository. Use each daily assessment
 | 3 | [Statistics and vector operations with visual lesson](docs/03-math/README.md) | Hand-calculated variance and scaling checked against CLI output |
 | 4 | [Exact numeric retrieval and banking-text demo](docs/04-similarity-search/README.md) | Metric comparison and recall for a labeled query |
 
+| 5 | Pending. No asynchronous collector found on `main` | Demonstrate bounded concurrency and retry behavior |
+| 6 | Pending. No dedicated testing framework found on `main` | Demonstrate a reusable test harness for AI utilities |
+| 7 | [Dataset Management API](docs/07-dataset-management-api/README.md) | Record requests, predict metric rankings, and verify persistence |
+
+## Implementation evidence
+
+- Days 01–04 existing unittest suite passed all 23 tests during Day 07 work.
+- Day 07 modules and integration tests compiled locally. The API test dependencies could not be installed locally because PyPI DNS resolution failed. See [testing](docs/07-dataset-management-api/TESTING.md) for runtime evidence.
+- Days 05–06 have no implementation on the audited branch. The existing unittest suite remains in place as regression coverage.
+- Day 07 assumes one local worker. Authentication, multipart ingress limits and crash reconciliation are pending. See the [implementation notes](docs/07-dataset-management-api/IMPLEMENTATION.md).
+
+Personal practice is tracked through the assessments. No personal completion was inferred from generated code or automated tests.
+
 [Skill matrix](SKILL_MATRIX.md)
