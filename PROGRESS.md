@@ -16,7 +16,7 @@ This page tracks what's implemented in the repository. Use each daily assessment
 ## Implementation evidence
 
 - Days 01–04 existing unittest suite passed all 23 tests during Day 07 work.
-- Day 07 modules and integration tests compiled locally. The API test dependencies could not be installed locally because PyPI DNS resolution failed. See [testing](docs/07-dataset-management-api/TESTING.md) for runtime evidence.
+- Day 07 modules and integration tests compiled locally. The API test dependencies could not be installed locally because PyPI DNS resolution failed. The [GitHub Actions run](https://github.com/hasanhazirbulan/build-until-hired-ai-engineering/actions/runs/49298126543) passed 31 API cases on Python 3.12 and all 23 legacy tests on each of Python 3.10, 3.12, and 3.14.
 - Days 05–06 have no implementation on the audited branch. The existing unittest suite remains in place as regression coverage.
 - Day 07 assumes one local worker. Authentication, multipart ingress limits and crash reconciliation are pending. See the [implementation notes](docs/07-dataset-management-api/IMPLEMENTATION.md).
 

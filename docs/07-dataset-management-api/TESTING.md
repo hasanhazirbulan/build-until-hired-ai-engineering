@@ -5,7 +5,7 @@ python -m unittest discover -s tests -v
 python -m pytest tests/api -q
 ```
 
-Legacy unittest discovery passed 23 tests locally. The API suite defines 31 cases across 20 test functions by counting parameterized inputs, with each test using pytest's temporary storage. Local dependency installation failed at PyPI DNS resolution. See the repository Actions run for runtime evidence.
+Legacy unittest discovery passed 23 tests locally. The API suite defines 31 cases across 20 test functions by counting parameterized inputs, with each test using pytest's temporary storage. Local dependency installation failed at PyPI DNS resolution. The [GitHub Actions run](https://github.com/hasanhazirbulan/build-until-hired-ai-engineering/actions/runs/49298126543) passed all 31 API cases on Python 3.12 in 1.03 seconds. It emitted one Starlette TestClient deprecation warning for its `httpx` adapter. All 23 legacy tests also passed on each of Python 3.10, 3.12, and 3.14.
 
 | Contract | Examples |
 | --- | --- |
