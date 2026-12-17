@@ -12,6 +12,7 @@ Python projects for dataset profiling, validation, vector retrieval, and a local
 | 6 | [AI Utility Testing Framework](docs/06-ai-utility-testing-framework/README.md) | Run reusable deterministic regression cases | [Day 6 workbook](docs/06-ai-utility-testing-framework/WORKBOOK.md) |
 | 7 | [Dataset Management API](docs/07-dataset-management-api/README.md) | Upload, profile, validate, and search stored datasets | [Day 7 workbook](docs/07-dataset-management-api/WORKBOOK.md) |
 | 8 | [DataPolish](docs/08-automated-data-cleaning/README.md) | Clean datasets in a Streamlit workspace | [Day 8 workbook](docs/08-automated-data-cleaning/WORKBOOK.md) |
+| 9 | [InsightLab](docs/09-sql-statistical-analysis/README.md) | Analyze sales with SQLite and test statistical assumptions | [Day 9 workbook](docs/09-sql-statistical-analysis/WORKBOOK.md) |
 
 The Day 01–04 guides each include a chart generated from the project examples, a Mermaid diagram, and guides for theory, research, implementation, testing, common mistakes, and daily assessment. Exercises, explained solutions, interview questions, and workbooks are linked from each daily README.
 

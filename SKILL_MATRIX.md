@@ -15,5 +15,6 @@ Use the evidence column to judge each skill after completing the relevant assess
 | SQLite and file lifecycle | [Day 7](docs/07-dataset-management-api/DAILY_ASSESSMENT.md) | Demonstrate persistence, cleanup, SQL value binding and a crash window |
 | API integration testing | [Day 7](docs/07-dataset-management-api/TESTING.md) | Show real HTTP cases with stable fixtures and explain the temporary storage boundary |
 | Reproducible data cleaning | [Day 8](docs/08-automated-data-cleaning/WORKBOOK.md) | Explain imputation, conversion losses, potential outliers, and idempotency |
+| SQL analytics and statistical inference | [Day 9](docs/09-sql-statistical-analysis/WORKBOOK.md) | Reconcile revenue, interpret correlation, and explain a conversion A/B test |
 
 The repository demonstrates these skills through source and tests. Personal proficiency remains unassessed until you record your own evidence.

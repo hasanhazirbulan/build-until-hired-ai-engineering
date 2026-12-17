@@ -12,8 +12,11 @@ This page tracks what's implemented in the repository. Use each daily assessment
 | 6 | [AI Utility Testing Framework](docs/06-ai-utility-testing-framework/README.md) | Demonstrate a reusable test harness for AI utilities |
 | 7 | [Dataset Management API](docs/07-dataset-management-api/README.md) | Record requests, predict metric rankings, and verify persistence in the [daily assessment](docs/07-dataset-management-api/DAILY_ASSESSMENT.md) |
 | 8 | [DataPolish](docs/08-automated-data-cleaning/README.md) | Compare cleaning previews, explain rule choices, and export CSV |
+| 9 | [InsightLab](docs/09-sql-statistical-analysis/README.md) | Reconcile SQL totals, explain statistical tests, and export reports |
 
 ## Implementation evidence
+
+- Day 09 passed 27 local tests, including year switching in Streamlit. The 20 Day 08 pytest cases and all 59 discovered unittest cases also passed.
 
 - Day 08 passed 20 pytest cases locally, including the Streamlit demo interaction. The 32 legacy unittest cases also passed.
 
