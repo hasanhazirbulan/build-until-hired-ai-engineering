@@ -1,24 +1,57 @@
 # Day 09 · InsightLab
 
-InsightLab is a local sales dashboard that combines SQLite analysis, descriptive statistics, and a conversion A/B test. Its reproducible synthetic dataset has 200 customers, 50 products, 1,000 orders, and 2,500 line items. The seed is 42.
+Explore monthly sales, compare statistical measures, and evaluate a conversion A/B test in a local Streamlit dashboard. The reproducible SQLite dataset contains 200 customers, 50 products, 1,000 orders, and 2,500 line items generated with seed 42.
+
+## Run the project
+
+Run these commands from the repository root.
 
 ```bash
 python3 -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements-insightlab.txt
 python -m streamlit run apps/insightlab/app.py
-python -m pytest tests/test_statistical_analysis.py -q
 ```
+
+## Worked example
+
+![Bar chart of synthetic 2025 monthly revenue, with August as the highest month](monthly-revenue.svg)
+
+The seeded 2025 orders total **1,077,116.19 currency units**. August is the highest month at **118,884.33** across **113 orders**. Switch the dashboard to 2024 to see how it displays a complete 12-month series when there are no orders.
 
 | View | What to try |
 | --- | --- |
-| Sales | Switch from 2025 to 2024. The monthly chart retains 12 months and shows zero revenue in 2024. |
-| Statistics | Compare Pearson and Spearman for units versus order value. Review the descriptive summary and regional Welch test. |
-| Conversion A/B test | Change the variant from 130 to 140 conversions out of 1,000 and see how lift and the two-sided p-value change. |
-| Exports | Download all report sections as JSON or the selected year's monthly sales as CSV. |
+| Sales | Compare monthly and category revenue, inspect the top five customers, and find customers without orders. |
+| Statistics | Compare Pearson and Spearman for units versus order value. Review order-value summaries and the regional Welch test. |
+| Conversion A/B test | Keep the control at 100 conversions out of 1,000. Change the variant from 130 to 140 out of 1,000 and compare lift and the two-sided p-value. |
+| Exports | Download the sales and statistics report as JSON or the selected year's monthly sales as CSV. |
 
-Monthly sales and its CSV export follow the selected year. Category revenue, top customers, and statistical summaries use the full fixture. Revenue is calculated from quantity and the recorded order-time price, both stored as integers. The dashboard charts convert cents to currency units, and exports preserve cents.
+The selected year controls monthly sales and its CSV export. Category totals, customer rankings, and descriptive statistics use the full fixture. SQLite computes revenue from quantities and order-time prices in integer cents. The charts display currency units, and exports retain cents.
 
-[Architecture](ARCHITECTURE.md) · [Implementation](IMPLEMENTATION.md) · [Theory](THEORY.md) · [Research](RESEARCH.md) · [Testing](TESTING.md)
+## Architecture
 
-[Workbook](WORKBOOK.md) · [Exercises](EXERCISES.md) · [Solutions](SOLUTIONS.md) · [Interview](INTERVIEW.md) · [Common mistakes](COMMON_MISTAKES.md) · [Daily assessment](DAILY_ASSESSMENT.md)
+```mermaid
+flowchart LR
+    Seed["Synthetic sales data"] --> Load["Transactional load"]
+    Load --> SQL["Read-only SQLite"]
+    SQL --> Analysis["SQL and SciPy analysis"]
+    Analysis --> UI["Dashboard and exports"]
+```
+
+See the [architecture](ARCHITECTURE.md) and [implementation walkthrough](IMPLEMENTATION.md) for the relational schema, rollback behavior, and parameterized queries.
+
+## Test the project
+
+```bash
+python -m pytest tests/test_statistical_analysis.py -q
+```
+
+The 27 Day 09 cases cover relational constraints, rollback, revenue reconciliation, statistical edge cases, exports, and the dashboard year filter. [Testing guide](TESTING.md)
+
+## Study path
+
+| Stage | Materials |
+| --- | --- |
+| Learn | [Workbook](WORKBOOK.md) · [Theory](THEORY.md) · [Research](RESEARCH.md) |
+| Practice | [Exercises](EXERCISES.md) · [Worked solutions](SOLUTIONS.md) · [Common mistakes](COMMON_MISTAKES.md) |
+| Review | [Interview questions](INTERVIEW.md) · [Daily assessment](DAILY_ASSESSMENT.md) |
