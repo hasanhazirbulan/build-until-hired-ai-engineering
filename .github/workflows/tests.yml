@@ -41,3 +41,12 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -r requirements-insightlab.txt
       - run: python -m pytest tests/test_statistical_analysis.py -q
+  sourcelens:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-sourcelens.txt
+      - run: python -m pytest tests/rag -q

@@ -13,8 +13,11 @@ This page tracks what's implemented in the repository. Use each daily assessment
 | 7 | [Dataset Management API](docs/07-dataset-management-api/README.md) | Record requests, predict metric rankings, and verify persistence in the [daily assessment](docs/07-dataset-management-api/DAILY_ASSESSMENT.md) |
 | 8 | [DataPolish](docs/08-automated-data-cleaning/README.md) | Compare cleaning previews, explain rule choices, and export CSV |
 | 9 | [InsightLab](docs/09-sql-statistical-analysis/README.md) | Reconcile SQL totals, explain statistical tests, and export reports |
+| 11 | [SourceLens](docs/11-mini-rag-system/README.md) | Verify citations, test abstention, and reproduce evaluation |
 
 ## Implementation evidence
+
+- Day 11's five-question offline fixture found the expected sources for all three answerable questions and abstained on both unsupported questions.
 
 - Day 09 passed 27 local tests, including year switching in Streamlit. The 20 Day 08 pytest cases and all 59 discovered unittest cases also passed.
 
