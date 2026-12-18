@@ -10,6 +10,17 @@ flowchart LR
     Outcomes --> Summary["JSON summary and exit code"]
 ```
 
+## Project retrospective
+
+**Problem.** Utility regressions can silently change downstream AI results if checks are ad hoc.
+
+**Engineering decision & trade-off.** Represent expected values, floating tolerances and expected exceptions as named repeatable cases with JSON outcomes.
+
+**What changed / evidence.** The demo checks a distance of 5, cosine of 0 and a required zero-vector ValueError. Test failures become a nonzero exit code.
+
+**What I would do differently today.** Extend the case model with property-based and randomized checks while retaining deterministic seeds, and verify numerical tolerances against reference libraries.
+
+
 ## Try it
 
 ```bash
