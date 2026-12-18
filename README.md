@@ -32,6 +32,17 @@ python3 -m unittest discover -s tests -v
 
 The CLI writes JSON to stdout. Exit code `0` means success, `1` means a readable dataset failed validation, and `2` means the command could not complete. Error diagnostics go to stderr. GitHub Actions runs the same test suite against Python 3.10, 3.12, and 3.14 on pushes and pull requests.
 
+## Project retrospective
+
+**Problem.** AI prototypes often skip repeatable data checks and evaluation.
+
+**Engineering decision & trade-off.** Build reusable data and math primitives, then compose them into APIs and cited retrieval with synthetic fixtures.
+
+**What changed / evidence.** The sequence spans CSV profiling, vector search, local cleaning, SQL and RAG; each daily example defines its evidence. No aggregate production business outcome.
+
+**What I would do differently today.** Set measurable evaluation criteria before each project, track baselines, and add scale and failure-mode tests.
+
+
 ## Run the Dataset Management API
 
 [Quickstart and learning materials](docs/07-dataset-management-api/README.md)
