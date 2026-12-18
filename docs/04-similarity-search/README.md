@@ -18,6 +18,17 @@ python3 -m ai_engineering search examples/vectors.csv 1 0 --metric euclidean --k
 python3 -m unittest discover -s tests -v
 ```
 
+## Project retrospective
+
+**Problem.** Similarity rank depends on what 'close' means, so a search feature needs an explicit metric choice.
+
+**Engineering decision & trade-off.** Reuse validated numerical primitives and perform exact scoring with bounded top-k selection; exactness makes the baseline interpretable but visits every coordinate.
+
+**What changed / evidence.** The example ranks aligned first by cosine (1) and near first by Euclidean distance (1), demonstrating different metric semantics.
+
+**What I would do differently today.** Create a labeled multi-query benchmark, measure recall and latency by corpus size, then compare approximate indexing to the exact baseline.
+
+
 ## Input and output
 
 The first CSV header must be `id`. Each remaining header names one numeric coordinate, in the same order as the query. IDs must be nonempty and unique. Empty or nonfinite coordinates cause an error, as does any zero vector used with cosine. Euclidean distance accepts zero vectors. The command writes JSON with metric, ordered feature names, candidate count, and results. An invalid input exits 2 and sends the diagnostic to stderr. A header-only CSV returns an empty result for a valid query.
