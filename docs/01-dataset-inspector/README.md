@@ -13,6 +13,17 @@ flowchart LR
     Target --> Report
 ```
 
+## Project retrospective
+
+**Problem.** A training dataset can conceal missing values and class imbalance before modeling begins.
+
+**Engineering decision & trade-off.** Profile normalized CSV strings and infer basic types without adding dependencies. Retain full rows for a small teaching dataset, trading memory use for simplicity.
+
+**What changed / evidence.** The four-row fixture reveals one missing income and a 3:1 target split; a majority predictor would achieve 75% accuracy on this sample.
+
+**What I would do differently today.** Stream rows for large files, define nullable types explicitly, and record profiling reports as baseline artifacts before comparing quality across datasets.
+
+
 ## Run the project
 
 ```bash
