@@ -2,6 +2,28 @@
 
 **Ask your documents. Verify every answer.** SourceLens is a local document Q&A app. It retrieves relevant passages, returns verbatim evidence with filename and location, and reports when the evidence score is too low to answer.
 
+## Demo
+
+![SourceLens API demo showing document indexing, a cited answer, and an unsupported question](demo.gif)
+
+The GIF replays responses from the local FastAPI app. It indexes three sample policies, answers a question with a quote from `returns.txt`, and abstains on a question outside those policies.
+
+## What I built
+
+- A local Streamlit workspace for querying TXT, Markdown, and optional text-based PDFs.
+- A FastAPI service with document ingestion, a persistent SQLite index, and typed citation responses.
+- Two retrieval modes. The deterministic token baseline runs offline, and MiniLM adds semantic retrieval as an optional mode.
+- A citation check that verifies every selected quote against the indexed passage, plus an explicit abstention when supporting evidence is missing.
+- A reproducible evaluation fixture and 34 automated tests covering ingestion, ranking, quote validation, the API, and the Streamlit demo.
+
+## What changed from Day 04
+
+| Day 04 | Day 11 |
+| --- | --- |
+| Rank vectors or a fixed set of banking documents. | Index uploaded documents as overlapping chunks with source locations. |
+| Return ranked matches and similarity scores. | Return an answer assembled from verified quotes, or report insufficient evidence. |
+| Evaluate retrieval against expected documents. | Check retrieval hits, citation accuracy, and abstention on the same fixture. |
+
 ## Run the project
 
 From the repository root, use Python 3.12 and install the base dependencies.
@@ -69,6 +91,15 @@ curl -s http://127.0.0.1:8000/ask -H 'Content-Type: application/json' \
 ```
 
 Exact quotations establish provenance. A matching quote can still be irrelevant to the question, especially for queries that share only a few terms with a source. Similarity is a ranking score. See [testing and limitations](TESTING.md).
+
+## What I would improve next
+
+| Improvement | How I would measure it |
+| --- | --- |
+| Add paraphrases and hard negatives with shared vocabulary. | Compare citation accuracy and unsupported-question abstention on a held-out set. |
+| Compare MiniLM with the offline baseline, including Turkish and English questions. | Report Recall@4 and query latency separately for each language. |
+| Add scanned PDF support with OCR and page references. | Measure extracted-text accuracy and verify that citation page numbers match the originals. |
+| Reuse the Streamlit index when the selected documents stay the same. | Measure how much faster the second question runs and verify that removed files stop appearing in results. |
 
 ## Study path
 
