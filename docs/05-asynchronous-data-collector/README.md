@@ -11,6 +11,17 @@ flowchart LR
     Fetch -->|Final outcome| Results["Ordered results"]
 ```
 
+## Project retrospective
+
+**Problem.** An HTTP data collection job should not discard successful records when one endpoint fails.
+
+**Engineering decision & trade-off.** Use bounded concurrency, transient retry/backoff and ordered outcomes; cap payload size and surface partial failure.
+
+**What changed / evidence.** The demo preserves two valid JSON records alongside an HTTP 404; partial failure yields exit code 1.
+
+**What I would do differently today.** Measure throughput and rate-limit behavior, add cancellation and retry jitter, and persist checkpoints for long-running ingestion.
+
+
 ## Try it
 
 ```bash
