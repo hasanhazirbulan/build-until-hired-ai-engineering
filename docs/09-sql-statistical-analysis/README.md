@@ -2,6 +2,17 @@
 
 Explore monthly sales, compare statistical measures, and evaluate a conversion A/B test in a local Streamlit dashboard. The reproducible SQLite dataset contains 200 customers, 50 products, 1,000 orders, and 2,500 line items generated with seed 42.
 
+## Project retrospective
+
+**Problem.** A dashboard can show trends without making the assumptions behind statistical conclusions visible.
+
+**Engineering decision & trade-off.** Use integer cents for revenue reconciliation, parameterized SQLite queries and separate descriptive statistics and A/B analysis.
+
+**What changed / evidence.** The seeded orders total 1,077,116.19 units in 2025; August leads with 118,884.33 across 113 orders. The README documents 27 test cases. All figures are synthetic.
+
+**What I would do differently today.** Add confidence intervals, effect sizes and experiment power; clearly align date filters across views and validate with an independent real dataset.
+
+
 ## Run the project
 
 Run these commands from the repository root.
