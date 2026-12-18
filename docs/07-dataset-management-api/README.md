@@ -2,6 +2,17 @@
 
 Upload a CSV once, then profile its columns, test a data contract, or rank its numeric rows through an HTTP API. SQLite stores metadata and the local filesystem stores CSV bytes. The original Day 01–04 CLI remains available.
 
+## Project retrospective
+
+**Problem.** Re-uploading the same CSV for each data operation wastes effort and makes workflows harder to automate.
+
+**Engineering decision & trade-off.** Store metadata in SQLite and bytes locally; expose existing utilities through typed HTTP routes instead of duplicating algorithms.
+
+**What changed / evidence.** A returned UUID enables profiling, contract checks and vector search on the same upload. The documented routes also support pagination and deletion.
+
+**What I would do differently today.** Add authentication, explicit storage recovery and multi-worker consistency tests before supporting larger or concurrent uploads.
+
+
 ## Follow a dataset through the API
 
 ```mermaid
