@@ -2,6 +2,17 @@
 
 **Ask your documents. Verify every answer.** SourceLens is a local document Q&A app. It retrieves relevant passages, returns verbatim evidence with filename and location, and reports when the evidence score is too low to answer.
 
+## Project retrospective
+
+**Problem.** Document Q&A is risky when a fluent answer cannot be traced back to supporting text.
+
+**Engineering decision & trade-off.** Start with exact quote validation and deterministic retrieval, add optional semantic search, and abstain below the evidence threshold rather than invent a source.
+
+**What changed / evidence.** The fixture demonstrates a 30-day returns answer with a source and abstention on an unrelated question. The README documents 34 tests and a five-question evaluation fixture.
+
+**What I would do differently today.** Expand the independent query set to paraphrases, contradictory documents and malicious content; benchmark recall and abstention by threshold, and evaluate optional models separately.
+
+
 ## Demo
 
 ![SourceLens API demo showing document indexing, a cited answer, and an unsupported question](demo.gif)
