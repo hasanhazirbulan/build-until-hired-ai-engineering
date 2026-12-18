@@ -35,3 +35,14 @@ The rule-based advisor runs locally. It makes suggestions based on issue counts.
 [Architecture](ARCHITECTURE.md) · [Research](RESEARCH.md) · [Exercises](EXERCISES.md) · [Testing](TESTING.md) · [Workbook](WORKBOOK.md)
 
 [Interview questions](INTERVIEW.md) · [Daily assessment](DAILY_ASSESSMENT.md)
+
+## Project retrospective
+
+**Problem.** Cleaning transformations can hide new problems, such as invalid dates becoming missing.
+
+**Engineering decision & trade-off.** Show profile, selectable rules, preview and operation audit before exporting a new CSV instead of mutating the original.
+
+**What changed / evidence.** The 1,000-row synthetic fixture contains 20 exact duplicates; the example exposes changes in validity, uniqueness and missing values rather than assuming every metric improves.
+
+**What I would do differently today.** Define quality metrics independently of selected rules, test irreversible transformations, and fit imputation/outlier thresholds on training data only.
+
