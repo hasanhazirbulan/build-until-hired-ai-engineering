@@ -13,6 +13,17 @@ flowchart TD
     Cells --> Report["Structured validation report"]
 ```
 
+## Project retrospective
+
+**Problem.** A one-time data audit cannot stop invalid records from returning in later datasets.
+
+**Engineering decision & trade-off.** Enforce a typed JSON contract and collect meaningful errors across records. Skip dependent checks after a parse failure to avoid misleading diagnostics.
+
+**What changed / evidence.** The invalid fixture reports nine issues and exits 1; the valid fixture exits 0. Typed IDs detect the 01/1 collision.
+
+**What I would do differently today.** Add versioned contracts, cross-field checks and severity levels; test malformed inputs with generated fixtures and measure error-report usefulness.
+
+
 ## Run the project
 
 ```bash
