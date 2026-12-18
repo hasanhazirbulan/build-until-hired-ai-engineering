@@ -12,6 +12,17 @@ flowchart TD
     Vectors --> Similarity["Distance and similarity scores"]
 ```
 
+## Project retrospective
+
+**Problem.** Scaling and retrieval become difficult to debug when numerical primitives are treated as black boxes.
+
+**Engineering decision & trade-off.** Implement explicit statistics and vector operations with finite-input and dimensionality checks; make zero-vector cosine an error rather than an arbitrary score.
+
+**What changed / evidence.** Worked examples verify mean 2 for [1,2,3], distance 5 for the 3–4–5 vector, and cosine 0 for orthogonal vectors.
+
+**What I would do differently today.** Use numerically stable algorithms for extreme magnitudes and separate scaler fitting from transformation to avoid leakage. Compare against a mature numerical library.
+
+
 ## Run the project
 
 ```bash
