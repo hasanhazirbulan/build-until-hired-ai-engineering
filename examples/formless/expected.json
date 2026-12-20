@@ -1,0 +1,6 @@
+[
+ {"file":"01.txt","posting":{"title":"Junior AI Engineer","company":"Example Labs","location":"Izmir","employment_type":"Full-time","experience":"0–2 years","skills":["Python","SQL","RAG"]}},
+ {"file":"02.txt","posting":{"title":"Backend Developer","company":"Demo Systems","location":null,"employment_type":null,"experience":null,"skills":["Python","FastAPI","SQLite"]}},
+ {"file":"03.txt","posting":{"title":"Machine Learning Intern","company":"Synthetic Studio","location":null,"employment_type":"Internship","experience":"No prior experience required","skills":["pandas","scikit-learn"]}},
+ {"file":"04.txt","posting":null}
+]

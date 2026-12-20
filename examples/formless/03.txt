@@ -1,0 +1,5 @@
+Role: Machine Learning Intern
+Company: Synthetic Studio
+Experience: No prior experience required
+Skills: pandas, scikit-learn
+Type: Internship

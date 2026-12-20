@@ -1,6 +1,6 @@
 # Build Until Hired — AI Engineer Edition
 
-Python projects for dataset profiling, validation, vector retrieval, and a local dataset management API. All sample data is synthetic. The Day 01–04 CLI uses the Python 3.10+ standard library.
+Python projects for dataset profiling, validation, vector retrieval, local dataset management, structured LLM output, tool calling and MCP. All sample data is synthetic. The Day 01–04 CLI uses the Python 3.10+ standard library.
 
 | Day | Project | Practice | Workbook |
 | --- | --- | --- | --- |
@@ -13,7 +13,10 @@ Python projects for dataset profiling, validation, vector retrieval, and a local
 | 7 | [Dataset Management API](docs/07-dataset-management-api/README.md) | Upload, profile, validate, and search stored datasets | [Day 7 workbook](docs/07-dataset-management-api/WORKBOOK.md) |
 | 8 | [DataPolish](docs/08-automated-data-cleaning/README.md) | Clean datasets in a Streamlit workspace | [Day 8 workbook](docs/08-automated-data-cleaning/WORKBOOK.md) |
 | 9 | [InsightLab](docs/09-sql-statistical-analysis/README.md) | Analyze sales with SQLite and test statistical assumptions | [Day 9 workbook](docs/09-sql-statistical-analysis/WORKBOOK.md) |
+| 10 | [Formless AI](docs/10-local-llm-structured-output/README.md) | Extract job postings into validated local JSON | [Day 10 workbook](docs/10-local-llm-structured-output/WORKBOOK.md) |
 | 11 | [SourceLens](docs/11-mini-rag-system/README.md) | Ask local documents and inspect cited evidence | [Day 11 workbook](docs/11-mini-rag-system/WORKBOOK.md) |
+| 12 | [ToolPilot](docs/12-tool-calling-ai-agent/README.md) | Route to typed, read-only tools and inspect traces | [Day 12 workbook](docs/12-tool-calling-ai-agent/WORKBOOK.md) |
+| 13 | [BridgeKit](docs/13-mcp-server/README.md) | Expose existing projects through MCP stdio | [Day 13 workbook](docs/13-mcp-server/WORKBOOK.md) |
 
 The Day 01–04 guides each include a chart generated from the project examples, a Mermaid diagram, and guides for theory, research, implementation, testing, common mistakes, and daily assessment. Exercises, explained solutions, interview questions, and workbooks are linked from each daily README.
 
@@ -38,7 +41,7 @@ The CLI writes JSON to stdout. Exit code `0` means success, `1` means a readable
 
 **Engineering decision & trade-off.** Build reusable data and math primitives, then compose them into APIs and cited retrieval with synthetic fixtures.
 
-**What changed / evidence.** The sequence spans CSV profiling, vector search, local cleaning, SQL and RAG; each daily example defines its evidence. No aggregate production business outcome.
+**What changed / evidence.** The sequence spans CSV profiling, vector search, local cleaning, SQL, structured extraction, RAG, tool calling and MCP; each daily example defines its evidence. No aggregate production business outcome.
 
 **What I would do differently today.** Set measurable evaluation criteria before each project, track baselines, and add scale and failure-mode tests.
 

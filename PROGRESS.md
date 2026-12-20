@@ -13,9 +13,17 @@ This page tracks what's implemented in the repository. Use each daily assessment
 | 7 | [Dataset Management API](docs/07-dataset-management-api/README.md) | Record requests, predict metric rankings, and verify persistence in the [daily assessment](docs/07-dataset-management-api/DAILY_ASSESSMENT.md) |
 | 8 | [DataPolish](docs/08-automated-data-cleaning/README.md) | Compare cleaning previews, explain rule choices, and export CSV |
 | 9 | [InsightLab](docs/09-sql-statistical-analysis/README.md) | Reconcile SQL totals, explain statistical tests, and export reports |
+| 10 | [Formless AI](docs/10-local-llm-structured-output/README.md) | Compare extracted fields and reject invented values |
 | 11 | [SourceLens](docs/11-mini-rag-system/README.md) | Verify citations, test abstention, and reproduce evaluation |
+| 12 | [ToolPilot](docs/12-tool-calling-ai-agent/README.md) | Demonstrate read-only execution and rejected tool calls |
+| 13 | [BridgeKit](docs/13-mcp-server/README.md) | Run MCP discovery, call tools and reject an unsafe dataset |
 
 ## Implementation evidence
+
+- Day 13: all 32 named subprocess MCP protocol subtests passed with SDK 1.29.0; five tools, three resources, two prompts. No remote/third-party host tested.
+- Day 12: 23 local tests passed; six of six offline fixture routes/statuses matched. Live Ollama not tested.
+- Day 10: 18 local tests passed; four of four baseline records/rejections matched. Live Ollama not tested.
+- Existing unittest discovery: 59 tests run, 1 skipped (optional Streamlit), no failures on Python 3.12.
 
 - Day 11's five-question offline fixture found the expected sources for all three answerable questions and abstained on both unsupported questions.
 

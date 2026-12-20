@@ -1,0 +1,8 @@
+We're hiring!
+Role: Junior AI Engineer
+Company: Example Labs
+Location: Izmir
+Employment: Full-time
+Experience: 0–2 years
+Skills: Python, SQL, RAG
+Our team builds document assistants.

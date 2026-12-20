@@ -1,0 +1,88 @@
+{
+  "tools": [
+    "dataset_profile",
+    "dataset_validate",
+    "statistics",
+    "sql_report",
+    "document_search"
+  ],
+  "resources": [
+    "bridgekit://catalog/datasets",
+    "bridgekit://schemas/customers",
+    "bridgekit://catalog/tools"
+  ],
+  "prompts": [
+    "inspect_dataset",
+    "answer_with_evidence"
+  ],
+  "profile": {
+    "row_count": 4,
+    "column_count": 4,
+    "duplicate_rows": 0,
+    "columns": {
+      "id": {
+        "type": "integer",
+        "missing": 0,
+        "unique": 4,
+        "min": 1,
+        "max": 4
+      },
+      "age": {
+        "type": "integer",
+        "missing": 0,
+        "unique": 4,
+        "min": 24,
+        "max": 51
+      },
+      "income": {
+        "type": "integer",
+        "missing": 1,
+        "unique": 3,
+        "min": 25000,
+        "max": 56000
+      },
+      "churn": {
+        "type": "string",
+        "missing": 0,
+        "unique": 2
+      }
+    },
+    "target": {
+      "name": "churn",
+      "missing": 0,
+      "classes": {
+        "no": {
+          "count": 3,
+          "fraction": 0.75
+        },
+        "yes": {
+          "count": 1,
+          "fraction": 0.25
+        }
+      }
+    }
+  },
+  "unsafe_dataset_blocked": true,
+  "answer": {
+    "status": "answered",
+    "answer": "Eligible products may be returned within 30 days of delivery.",
+    "citations": [
+      {
+        "document_id": "38bf5d27db8ee7792090171116a77b2cf3ef156d76e29b6b36ae56d2ad565c64",
+        "filename": "returns.txt",
+        "chunk": 1,
+        "page": null,
+        "quote": "Eligible products may be returned within 30 days of delivery.",
+        "score": 0.3086066999241839
+      }
+    ]
+  },
+  "catalog": {
+    "datasets": [
+      "customers",
+      "customers-invalid"
+    ],
+    "provenance": "bundled synthetic fixtures"
+  },
+  "prompt": "Use dataset_profile and dataset_validate for dataset=customers. Summarize row count, missing values and contract violations from tool results. Do not invent values. Flag limitations of synthetic data."
+}

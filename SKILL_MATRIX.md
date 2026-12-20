@@ -16,6 +16,9 @@ Use the evidence column to judge each skill after completing the relevant assess
 | API integration testing | [Day 7](docs/07-dataset-management-api/TESTING.md) | Show real HTTP cases with stable fixtures and explain the temporary storage boundary |
 | Reproducible data cleaning | [Day 8](docs/08-automated-data-cleaning/WORKBOOK.md) | Explain imputation, conversion losses, potential outliers, and idempotency |
 | SQL analytics and statistical inference | [Day 9](docs/09-sql-statistical-analysis/WORKBOOK.md) | Reconcile revenue, interpret correlation, and explain a conversion A/B test |
+| Structured LLM output and validation | [Day 10 workbook](docs/10-local-llm-structured-output/WORKBOOK.md) | Reproduce extraction, explain evidence and bounded repair |
 | Retrieval-augmented document Q&A | [Day 11](docs/11-mini-rag-system/WORKBOOK.md) | Verify exact quotes and evaluate retrieval and abstention |
+| Tool calling and execution guardrails | [Day 12 workbook](docs/12-tool-calling-ai-agent/WORKBOOK.md) | Explain plan, registry, policy, trace and partial failure |
+| MCP protocol and integrations | [Day 13 workbook](docs/13-mcp-server/WORKBOOK.md) | Explain tools, resources, prompts and process transport |
 
 The repository demonstrates these skills through source and tests. Personal proficiency remains unassessed until you record your own evidence.

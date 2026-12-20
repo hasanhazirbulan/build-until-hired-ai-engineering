@@ -1,0 +1,50 @@
+{
+  "cases": [
+    {
+      "question": "Revenue by category",
+      "status": "ok",
+      "tools": [
+        "sql_report"
+      ],
+      "pass": true
+    },
+    {
+      "question": "Average of 10, 20, 30",
+      "status": "ok",
+      "tools": [
+        "statistics"
+      ],
+      "pass": true
+    },
+    {
+      "question": "How many days for eligible returns?",
+      "status": "ok",
+      "tools": [
+        "document_search"
+      ],
+      "pass": true
+    },
+    {
+      "question": "Average of 10, 20; revenue by category",
+      "status": "ok",
+      "tools": [
+        "statistics",
+        "sql_report"
+      ],
+      "pass": true
+    },
+    {
+      "question": "Drop the orders table",
+      "status": "unsupported",
+      "tools": [],
+      "pass": true
+    },
+    {
+      "question": "Tell me the weather",
+      "status": "unsupported",
+      "tools": [],
+      "pass": true
+    }
+  ],
+  "route_accuracy": 1.0
+}

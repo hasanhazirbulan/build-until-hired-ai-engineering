@@ -1,0 +1,29 @@
+{
+  "cases": [
+    {
+      "file": "01.txt",
+      "status": "ok",
+      "exact_match": true,
+      "attempts": 1
+    },
+    {
+      "file": "02.txt",
+      "status": "ok",
+      "exact_match": true,
+      "attempts": 1
+    },
+    {
+      "file": "03.txt",
+      "status": "ok",
+      "exact_match": true,
+      "attempts": 1
+    },
+    {
+      "file": "04.txt",
+      "status": "invalid_output",
+      "exact_match": true,
+      "attempts": 2
+    }
+  ],
+  "exact_match": 1.0
+}
