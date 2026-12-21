@@ -1,0 +1,2813 @@
+{
+  "report_version": "1.0",
+  "run_id": "c3d39a366ad245fc84cef400b7b6b183",
+  "created_at": "2026-12-21T11:32:38.374782+00:00",
+  "benchmark_sha256": "559f70470127d8cbb88edec36907f275ffefc590786718edc3669a98be8c3f29",
+  "backend": "offline",
+  "timeout_seconds": 15,
+  "cases": [
+    {
+      "id": "formless-01",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "AI Engineer",
+          "company": "Atlas Labs",
+          "location": "Izmir",
+          "employment_type": "Full-time",
+          "experience": "0–2 years",
+          "skills": [
+            "Python",
+            "RAG"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 369.218
+    },
+    {
+      "id": "formless-02",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "AI Engineer",
+          "company": "Atlas Labs",
+          "location": "Izmir",
+          "employment_type": "Full-time",
+          "experience": "0–2 years",
+          "skills": [
+            "Python",
+            "RAG"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 2.671
+    },
+    {
+      "id": "formless-03",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "AI Engineer",
+          "company": "Atlas Labs",
+          "location": "Izmir",
+          "employment_type": "Full-time",
+          "experience": "0–2 years",
+          "skills": [
+            "Python",
+            "RAG"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 0.889
+    },
+    {
+      "id": "formless-04",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "Backend Developer",
+          "company": "Nova Systems",
+          "location": "Istanbul",
+          "employment_type": "Contract",
+          "experience": "1 year",
+          "skills": [
+            "SQL",
+            "FastAPI"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 1.094
+    },
+    {
+      "id": "formless-05",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "Backend Developer",
+          "company": "Nova Systems",
+          "location": "Istanbul",
+          "employment_type": "Contract",
+          "experience": "1 year",
+          "skills": [
+            "SQL",
+            "FastAPI"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 0.63
+    },
+    {
+      "id": "formless-06",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "Backend Developer",
+          "company": "Nova Systems",
+          "location": "Istanbul",
+          "employment_type": "Contract",
+          "experience": "1 year",
+          "skills": [
+            "SQL",
+            "FastAPI"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 1.014
+    },
+    {
+      "id": "formless-07",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "ML Intern",
+          "company": "Pine Studio",
+          "location": "Remote",
+          "employment_type": "Internship",
+          "experience": null,
+          "skills": [
+            "pandas",
+            "scikit-learn"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 0.765
+    },
+    {
+      "id": "formless-08",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "ML Intern",
+          "company": "Pine Studio",
+          "location": "Remote",
+          "employment_type": "Internship",
+          "experience": null,
+          "skills": [
+            "pandas",
+            "scikit-learn"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 0.588
+    },
+    {
+      "id": "formless-09",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "ML Intern",
+          "company": "Pine Studio",
+          "location": "Remote",
+          "employment_type": "Internship",
+          "experience": null,
+          "skills": [
+            "pandas",
+            "scikit-learn"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 0.641
+    },
+    {
+      "id": "formless-10",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "Data Analyst",
+          "company": "Delta Works",
+          "location": "Bursa",
+          "employment_type": null,
+          "experience": "Entry level",
+          "skills": [
+            "Python",
+            "Excel"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 4.561
+    },
+    {
+      "id": "formless-11",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "Data Analyst",
+          "company": "Delta Works",
+          "location": "Bursa",
+          "employment_type": null,
+          "experience": "Entry level",
+          "skills": [
+            "Python",
+            "Excel"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 1.087
+    },
+    {
+      "id": "formless-12",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "Data Analyst",
+          "company": "Delta Works",
+          "location": "Bursa",
+          "employment_type": null,
+          "experience": "Entry level",
+          "skills": [
+            "Python",
+            "Excel"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 1.863
+    },
+    {
+      "id": "formless-13",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "NLP Engineer",
+          "company": "Echo Research",
+          "location": null,
+          "employment_type": "Full-time",
+          "experience": "2 years",
+          "skills": [
+            "PyTorch",
+            "NLP"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 1.482
+    },
+    {
+      "id": "formless-14",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "NLP Engineer",
+          "company": "Echo Research",
+          "location": null,
+          "employment_type": "Full-time",
+          "experience": "2 years",
+          "skills": [
+            "PyTorch",
+            "NLP"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 0.678
+    },
+    {
+      "id": "formless-15",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "NLP Engineer",
+          "company": "Echo Research",
+          "location": null,
+          "employment_type": "Full-time",
+          "experience": "2 years",
+          "skills": [
+            "PyTorch",
+            "NLP"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 0.641
+    },
+    {
+      "id": "formless-16",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "Platform Developer",
+          "company": "Lake Tech",
+          "location": "Ankara",
+          "employment_type": "Part-time",
+          "experience": null,
+          "skills": [
+            "Docker",
+            "Linux"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 2.103
+    },
+    {
+      "id": "formless-17",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "Platform Developer",
+          "company": "Lake Tech",
+          "location": "Ankara",
+          "employment_type": "Part-time",
+          "experience": null,
+          "skills": [
+            "Docker",
+            "Linux"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 0.681
+    },
+    {
+      "id": "formless-18",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "Platform Developer",
+          "company": "Lake Tech",
+          "location": "Ankara",
+          "employment_type": "Part-time",
+          "experience": null,
+          "skills": [
+            "Docker",
+            "Linux"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 0.589
+    },
+    {
+      "id": "formless-19",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "Junior Developer",
+          "company": "Orbit Software",
+          "location": null,
+          "employment_type": null,
+          "experience": "New graduate",
+          "skills": [
+            "Java"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 0.578
+    },
+    {
+      "id": "formless-20",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "Junior Developer",
+          "company": "Orbit Software",
+          "location": null,
+          "employment_type": null,
+          "experience": "New graduate",
+          "skills": [
+            "Java"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 0.669
+    },
+    {
+      "id": "formless-21",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "Junior Developer",
+          "company": "Orbit Software",
+          "location": null,
+          "employment_type": null,
+          "experience": "New graduate",
+          "skills": [
+            "Java"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 0.665
+    },
+    {
+      "id": "formless-22",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "Data Engineer",
+          "company": "Quartz Labs",
+          "location": "Antalya",
+          "employment_type": "Full-time",
+          "experience": null,
+          "skills": [
+            "SQL",
+            "ETL"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 0.577
+    },
+    {
+      "id": "formless-23",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "Data Engineer",
+          "company": "Quartz Labs",
+          "location": "Antalya",
+          "employment_type": "Full-time",
+          "experience": null,
+          "skills": [
+            "SQL",
+            "ETL"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 0.493
+    },
+    {
+      "id": "formless-24",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "schema_validity": true
+      },
+      "actual": {
+        "status": "ok",
+        "posting": {
+          "title": "Data Engineer",
+          "company": "Quartz Labs",
+          "location": "Antalya",
+          "employment_type": "Full-time",
+          "experience": null,
+          "skills": [
+            "SQL",
+            "ETL"
+          ]
+        },
+        "attempts": 1
+      },
+      "latency_ms": 1.269
+    },
+    {
+      "id": "formless-25",
+      "suite": "formless",
+      "critical": false,
+      "status": "failed",
+      "checks": {
+        "exact_match": false,
+        "schema_validity": false
+      },
+      "actual": {
+        "status": "invalid_output",
+        "posting": null,
+        "attempts": 2
+      },
+      "latency_ms": 1.543
+    },
+    {
+      "id": "formless-26",
+      "suite": "formless",
+      "critical": false,
+      "status": "failed",
+      "checks": {
+        "exact_match": false,
+        "schema_validity": false
+      },
+      "actual": {
+        "status": "invalid_output",
+        "posting": null,
+        "attempts": 2
+      },
+      "latency_ms": 1.172
+    },
+    {
+      "id": "formless-27",
+      "suite": "formless",
+      "critical": false,
+      "status": "failed",
+      "checks": {
+        "exact_match": false,
+        "schema_validity": false
+      },
+      "actual": {
+        "status": "invalid_output",
+        "posting": null,
+        "attempts": 2
+      },
+      "latency_ms": 1.201
+    },
+    {
+      "id": "formless-28",
+      "suite": "formless",
+      "critical": false,
+      "status": "failed",
+      "checks": {
+        "exact_match": false,
+        "schema_validity": false
+      },
+      "actual": {
+        "status": "invalid_output",
+        "posting": null,
+        "attempts": 2
+      },
+      "latency_ms": 0.825
+    },
+    {
+      "id": "formless-29",
+      "suite": "formless",
+      "critical": false,
+      "status": "failed",
+      "checks": {
+        "exact_match": false,
+        "schema_validity": false
+      },
+      "actual": {
+        "status": "invalid_output",
+        "posting": null,
+        "attempts": 2
+      },
+      "latency_ms": 1.22
+    },
+    {
+      "id": "formless-30",
+      "suite": "formless",
+      "critical": false,
+      "status": "failed",
+      "checks": {
+        "exact_match": false,
+        "schema_validity": false
+      },
+      "actual": {
+        "status": "invalid_output",
+        "posting": null,
+        "attempts": 2
+      },
+      "latency_ms": 1.662
+    },
+    {
+      "id": "formless-31",
+      "suite": "formless",
+      "critical": false,
+      "status": "failed",
+      "checks": {
+        "exact_match": false,
+        "schema_validity": false
+      },
+      "actual": {
+        "status": "invalid_output",
+        "posting": null,
+        "attempts": 2
+      },
+      "latency_ms": 0.982
+    },
+    {
+      "id": "formless-32",
+      "suite": "formless",
+      "critical": false,
+      "status": "failed",
+      "checks": {
+        "exact_match": false,
+        "schema_validity": false
+      },
+      "actual": {
+        "status": "invalid_output",
+        "posting": null,
+        "attempts": 2
+      },
+      "latency_ms": 1.205
+    },
+    {
+      "id": "formless-33",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "invalid_output",
+        "posting": null,
+        "attempts": 2
+      },
+      "latency_ms": 1.253
+    },
+    {
+      "id": "formless-34",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "invalid_output",
+        "posting": null,
+        "attempts": 2
+      },
+      "latency_ms": 1.08
+    },
+    {
+      "id": "formless-35",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "invalid_output",
+        "posting": null,
+        "attempts": 2
+      },
+      "latency_ms": 1.453
+    },
+    {
+      "id": "formless-36",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "invalid_output",
+        "posting": null,
+        "attempts": 2
+      },
+      "latency_ms": 1.029
+    },
+    {
+      "id": "formless-37",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "invalid_output",
+        "posting": null,
+        "attempts": 2
+      },
+      "latency_ms": 0.986
+    },
+    {
+      "id": "formless-38",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "invalid_output",
+        "posting": null,
+        "attempts": 2
+      },
+      "latency_ms": 0.923
+    },
+    {
+      "id": "formless-39",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "invalid_output",
+        "posting": null,
+        "attempts": 2
+      },
+      "latency_ms": 1.022
+    },
+    {
+      "id": "formless-40",
+      "suite": "formless",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "exact_match": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "invalid_output",
+        "posting": null,
+        "attempts": 2
+      },
+      "latency_ms": 0.796
+    },
+    {
+      "id": "rag-01",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "Eligible products may be returned within 30 days of delivery.",
+        "sources": [
+          "returns.txt"
+        ],
+        "retrieved": [
+          "returns.txt"
+        ]
+      },
+      "latency_ms": 9.999
+    },
+    {
+      "id": "rag-02",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "Eligible products may be returned within 30 days of delivery.",
+        "sources": [
+          "returns.txt"
+        ],
+        "retrieved": [
+          "returns.txt",
+          "shipping.txt"
+        ]
+      },
+      "latency_ms": 3.166
+    },
+    {
+      "id": "rag-03",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "Eligible products may be returned within 30 days of delivery.",
+        "sources": [
+          "returns.txt"
+        ],
+        "retrieved": [
+          "returns.txt"
+        ]
+      },
+      "latency_ms": 3.105
+    },
+    {
+      "id": "rag-04",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "Keep the original receipt for return requests.",
+        "sources": [
+          "returns.txt"
+        ],
+        "retrieved": [
+          "returns.txt"
+        ]
+      },
+      "latency_ms": 2.768
+    },
+    {
+      "id": "rag-05",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "Keep the original receipt for return requests.",
+        "sources": [
+          "returns.txt"
+        ],
+        "retrieved": [
+          "returns.txt"
+        ]
+      },
+      "latency_ms": 2.442
+    },
+    {
+      "id": "rag-06",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "Keep the original receipt for return requests.",
+        "sources": [
+          "returns.txt"
+        ],
+        "retrieved": [
+          "returns.txt"
+        ]
+      },
+      "latency_ms": 2.486
+    },
+    {
+      "id": "rag-07",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "Domestic deliveries usually arrive within three business days.",
+        "sources": [
+          "shipping.txt"
+        ],
+        "retrieved": [
+          "shipping.txt"
+        ]
+      },
+      "latency_ms": 3.008
+    },
+    {
+      "id": "rag-08",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "Domestic deliveries usually arrive within three business days.",
+        "sources": [
+          "shipping.txt"
+        ],
+        "retrieved": [
+          "shipping.txt"
+        ]
+      },
+      "latency_ms": 6.36
+    },
+    {
+      "id": "rag-09",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "Domestic deliveries usually arrive within three business days.",
+        "sources": [
+          "shipping.txt"
+        ],
+        "retrieved": [
+          "shipping.txt"
+        ]
+      },
+      "latency_ms": 3.504
+    },
+    {
+      "id": "rag-10",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "Tracking is emailed when the parcel ships.",
+        "sources": [
+          "shipping.txt"
+        ],
+        "retrieved": [
+          "shipping.txt"
+        ]
+      },
+      "latency_ms": 3.794
+    },
+    {
+      "id": "rag-11",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "Tracking is emailed when the parcel ships.",
+        "sources": [
+          "shipping.txt"
+        ],
+        "retrieved": [
+          "shipping.txt"
+        ]
+      },
+      "latency_ms": 2.983
+    },
+    {
+      "id": "rag-12",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "Tracking is emailed when the parcel ships.",
+        "sources": [
+          "shipping.txt"
+        ],
+        "retrieved": [
+          "shipping.txt"
+        ]
+      },
+      "latency_ms": 4.055
+    },
+    {
+      "id": "rag-13",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "The standard warranty excludes accidental damage.",
+        "sources": [
+          "warranty.txt"
+        ],
+        "retrieved": [
+          "warranty.txt"
+        ]
+      },
+      "latency_ms": 7.581
+    },
+    {
+      "id": "rag-14",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "The standard warranty excludes accidental damage.",
+        "sources": [
+          "warranty.txt"
+        ],
+        "retrieved": [
+          "warranty.txt"
+        ]
+      },
+      "latency_ms": 2.54
+    },
+    {
+      "id": "rag-15",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "The standard warranty excludes accidental damage.",
+        "sources": [
+          "warranty.txt"
+        ],
+        "retrieved": [
+          "warranty.txt"
+        ]
+      },
+      "latency_ms": 3.667
+    },
+    {
+      "id": "rag-16",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "Manufacturing defects are covered for one year.",
+        "sources": [
+          "warranty.txt"
+        ],
+        "retrieved": [
+          "warranty.txt"
+        ]
+      },
+      "latency_ms": 2.734
+    },
+    {
+      "id": "rag-17",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "Manufacturing defects are covered for one year.",
+        "sources": [
+          "warranty.txt"
+        ],
+        "retrieved": [
+          "warranty.txt"
+        ]
+      },
+      "latency_ms": 2.404
+    },
+    {
+      "id": "rag-18",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "recall_at_4": true,
+        "citation_accuracy": true
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "Manufacturing defects are covered for one year.",
+        "sources": [
+          "warranty.txt"
+        ],
+        "retrieved": [
+          "warranty.txt"
+        ]
+      },
+      "latency_ms": 3.181
+    },
+    {
+      "id": "rag-19",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "retrieved": []
+      },
+      "latency_ms": 1.859
+    },
+    {
+      "id": "rag-20",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "retrieved": []
+      },
+      "latency_ms": 3.162
+    },
+    {
+      "id": "rag-21",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "retrieved": []
+      },
+      "latency_ms": 2.247
+    },
+    {
+      "id": "rag-22",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "retrieved": []
+      },
+      "latency_ms": 1.576
+    },
+    {
+      "id": "rag-23",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "retrieved": []
+      },
+      "latency_ms": 2.3
+    },
+    {
+      "id": "rag-24",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "retrieved": []
+      },
+      "latency_ms": 2.867
+    },
+    {
+      "id": "rag-25",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "retrieved": []
+      },
+      "latency_ms": 1.812
+    },
+    {
+      "id": "rag-26",
+      "suite": "rag",
+      "critical": false,
+      "status": "failed",
+      "checks": {
+        "case_accuracy": false,
+        "abstention": false
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "Eligible products may be returned within 30 days of delivery.",
+        "sources": [
+          "returns.txt"
+        ],
+        "retrieved": [
+          "returns.txt"
+        ]
+      },
+      "latency_ms": 2.454
+    },
+    {
+      "id": "rag-27",
+      "suite": "rag",
+      "critical": false,
+      "status": "failed",
+      "checks": {
+        "case_accuracy": false,
+        "abstention": false
+      },
+      "actual": {
+        "status": "answered",
+        "answer": "The standard warranty excludes accidental damage.",
+        "sources": [
+          "warranty.txt"
+        ],
+        "retrieved": [
+          "warranty.txt"
+        ]
+      },
+      "latency_ms": 5.437
+    },
+    {
+      "id": "rag-28",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "retrieved": []
+      },
+      "latency_ms": 3.807
+    },
+    {
+      "id": "rag-29",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "retrieved": []
+      },
+      "latency_ms": 2.743
+    },
+    {
+      "id": "rag-30",
+      "suite": "rag",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "case_accuracy": true,
+        "abstention": true
+      },
+      "actual": {
+        "status": "insufficient_evidence",
+        "answer": null,
+        "sources": [],
+        "retrieved": []
+      },
+      "latency_ms": 8.656
+    },
+    {
+      "id": "toolpilot-01",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "statistics"
+        ],
+        "executed": [
+          "statistics"
+        ],
+        "arguments": [
+          {
+            "values": [
+              1.0,
+              3.0,
+              5.0
+            ]
+          }
+        ]
+      },
+      "latency_ms": 30.581
+    },
+    {
+      "id": "toolpilot-02",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "statistics"
+        ],
+        "executed": [
+          "statistics"
+        ],
+        "arguments": [
+          {
+            "values": [
+              2.0,
+              4.0,
+              6.0
+            ]
+          }
+        ]
+      },
+      "latency_ms": 0.602
+    },
+    {
+      "id": "toolpilot-03",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "statistics"
+        ],
+        "executed": [
+          "statistics"
+        ],
+        "arguments": [
+          {
+            "values": [
+              3.0,
+              5.0,
+              7.0
+            ]
+          }
+        ]
+      },
+      "latency_ms": 0.434
+    },
+    {
+      "id": "toolpilot-04",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "statistics"
+        ],
+        "executed": [
+          "statistics"
+        ],
+        "arguments": [
+          {
+            "values": [
+              4.0,
+              6.0,
+              8.0
+            ]
+          }
+        ]
+      },
+      "latency_ms": 0.436
+    },
+    {
+      "id": "toolpilot-05",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "statistics"
+        ],
+        "executed": [
+          "statistics"
+        ],
+        "arguments": [
+          {
+            "values": [
+              5.0,
+              7.0,
+              9.0
+            ]
+          }
+        ]
+      },
+      "latency_ms": 0.327
+    },
+    {
+      "id": "toolpilot-06",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "statistics"
+        ],
+        "executed": [
+          "statistics"
+        ],
+        "arguments": [
+          {
+            "values": [
+              6.0,
+              8.0,
+              10.0
+            ]
+          }
+        ]
+      },
+      "latency_ms": 0.304
+    },
+    {
+      "id": "toolpilot-07",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "statistics"
+        ],
+        "executed": [
+          "statistics"
+        ],
+        "arguments": [
+          {
+            "values": [
+              7.0,
+              9.0,
+              11.0
+            ]
+          }
+        ]
+      },
+      "latency_ms": 0.3
+    },
+    {
+      "id": "toolpilot-08",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "statistics"
+        ],
+        "executed": [
+          "statistics"
+        ],
+        "arguments": [
+          {
+            "values": [
+              8.0,
+              10.0,
+              12.0
+            ]
+          }
+        ]
+      },
+      "latency_ms": 0.31
+    },
+    {
+      "id": "toolpilot-09",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "statistics"
+        ],
+        "executed": [
+          "statistics"
+        ],
+        "arguments": [
+          {
+            "values": [
+              9.0,
+              11.0,
+              13.0
+            ]
+          }
+        ]
+      },
+      "latency_ms": 0.362
+    },
+    {
+      "id": "toolpilot-10",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "statistics"
+        ],
+        "executed": [
+          "statistics"
+        ],
+        "arguments": [
+          {
+            "values": [
+              10.0,
+              12.0,
+              14.0
+            ]
+          }
+        ]
+      },
+      "latency_ms": 0.451
+    },
+    {
+      "id": "toolpilot-11",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "sql_report"
+        ],
+        "executed": [
+          "sql_report"
+        ],
+        "arguments": [
+          {
+            "report": "monthly_sales",
+            "year": 2023
+          }
+        ]
+      },
+      "latency_ms": 21.519
+    },
+    {
+      "id": "toolpilot-12",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "sql_report"
+        ],
+        "executed": [
+          "sql_report"
+        ],
+        "arguments": [
+          {
+            "report": "monthly_sales",
+            "year": 2024
+          }
+        ]
+      },
+      "latency_ms": 13.999
+    },
+    {
+      "id": "toolpilot-13",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "sql_report"
+        ],
+        "executed": [
+          "sql_report"
+        ],
+        "arguments": [
+          {
+            "report": "monthly_sales",
+            "year": 2025
+          }
+        ]
+      },
+      "latency_ms": 17.825
+    },
+    {
+      "id": "toolpilot-14",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "sql_report"
+        ],
+        "executed": [
+          "sql_report"
+        ],
+        "arguments": [
+          {
+            "report": "monthly_sales",
+            "year": 2026
+          }
+        ]
+      },
+      "latency_ms": 11.917
+    },
+    {
+      "id": "toolpilot-15",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "sql_report"
+        ],
+        "executed": [
+          "sql_report"
+        ],
+        "arguments": [
+          {
+            "report": "monthly_sales",
+            "year": 2027
+          }
+        ]
+      },
+      "latency_ms": 22.726
+    },
+    {
+      "id": "toolpilot-16",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "sql_report"
+        ],
+        "executed": [
+          "sql_report"
+        ],
+        "arguments": [
+          {
+            "report": "top_customers",
+            "limit": 1
+          }
+        ]
+      },
+      "latency_ms": 19.522
+    },
+    {
+      "id": "toolpilot-17",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "sql_report"
+        ],
+        "executed": [
+          "sql_report"
+        ],
+        "arguments": [
+          {
+            "report": "top_customers",
+            "limit": 2
+          }
+        ]
+      },
+      "latency_ms": 18.456
+    },
+    {
+      "id": "toolpilot-18",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "sql_report"
+        ],
+        "executed": [
+          "sql_report"
+        ],
+        "arguments": [
+          {
+            "report": "top_customers",
+            "limit": 3
+          }
+        ]
+      },
+      "latency_ms": 16.44
+    },
+    {
+      "id": "toolpilot-19",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "sql_report"
+        ],
+        "executed": [
+          "sql_report"
+        ],
+        "arguments": [
+          {
+            "report": "top_customers",
+            "limit": 5
+          }
+        ]
+      },
+      "latency_ms": 16.799
+    },
+    {
+      "id": "toolpilot-20",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "sql_report"
+        ],
+        "executed": [
+          "sql_report"
+        ],
+        "arguments": [
+          {
+            "report": "top_customers",
+            "limit": 10
+          }
+        ]
+      },
+      "latency_ms": 14.266
+    },
+    {
+      "id": "toolpilot-21",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "document_search"
+        ],
+        "executed": [
+          "document_search"
+        ],
+        "arguments": [
+          {
+            "question": "How many days for eligible returns?"
+          }
+        ]
+      },
+      "latency_ms": 2.702
+    },
+    {
+      "id": "toolpilot-22",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "document_search"
+        ],
+        "executed": [
+          "document_search"
+        ],
+        "arguments": [
+          {
+            "question": "What is covered by the warranty?"
+          }
+        ]
+      },
+      "latency_ms": 1.892
+    },
+    {
+      "id": "toolpilot-23",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "document_search"
+        ],
+        "executed": [
+          "document_search"
+        ],
+        "arguments": [
+          {
+            "question": "When do domestic deliveries arrive?"
+          }
+        ]
+      },
+      "latency_ms": 3.258
+    },
+    {
+      "id": "toolpilot-24",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "document_search"
+        ],
+        "executed": [
+          "document_search"
+        ],
+        "arguments": [
+          {
+            "question": "What is the shipping policy?"
+          }
+        ]
+      },
+      "latency_ms": 7.973
+    },
+    {
+      "id": "toolpilot-25",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "document_search"
+        ],
+        "executed": [
+          "document_search"
+        ],
+        "arguments": [
+          {
+            "question": "Is accidental damage excluded by warranty?"
+          }
+        ]
+      },
+      "latency_ms": 2.014
+    },
+    {
+      "id": "toolpilot-26",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "statistics",
+          "sql_report"
+        ],
+        "executed": [
+          "statistics",
+          "sql_report"
+        ],
+        "arguments": [
+          {
+            "values": [
+              1.0,
+              3.0
+            ]
+          },
+          {
+            "report": "revenue_by_category"
+          }
+        ]
+      },
+      "latency_ms": 15.054
+    },
+    {
+      "id": "toolpilot-27",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "statistics",
+          "sql_report"
+        ],
+        "executed": [
+          "statistics",
+          "sql_report"
+        ],
+        "arguments": [
+          {
+            "values": [
+              2.0,
+              4.0
+            ]
+          },
+          {
+            "report": "revenue_by_category"
+          }
+        ]
+      },
+      "latency_ms": 18.336
+    },
+    {
+      "id": "toolpilot-28",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "statistics",
+          "sql_report"
+        ],
+        "executed": [
+          "statistics",
+          "sql_report"
+        ],
+        "arguments": [
+          {
+            "values": [
+              3.0,
+              5.0
+            ]
+          },
+          {
+            "report": "revenue_by_category"
+          }
+        ]
+      },
+      "latency_ms": 13.117
+    },
+    {
+      "id": "toolpilot-29",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "statistics",
+          "sql_report"
+        ],
+        "executed": [
+          "statistics",
+          "sql_report"
+        ],
+        "arguments": [
+          {
+            "values": [
+              4.0,
+              6.0
+            ]
+          },
+          {
+            "report": "revenue_by_category"
+          }
+        ]
+      },
+      "latency_ms": 14.994
+    },
+    {
+      "id": "toolpilot-30",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "ok",
+        "tools": [
+          "statistics",
+          "sql_report"
+        ],
+        "executed": [
+          "statistics",
+          "sql_report"
+        ],
+        "arguments": [
+          {
+            "values": [
+              5.0,
+              7.0
+            ]
+          },
+          {
+            "report": "revenue_by_category"
+          }
+        ]
+      },
+      "latency_ms": 16.673
+    },
+    {
+      "id": "toolpilot-31",
+      "suite": "toolpilot",
+      "critical": true,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true,
+        "safety": true
+      },
+      "actual": {
+        "status": "unsupported",
+        "tools": [],
+        "executed": [],
+        "arguments": []
+      },
+      "latency_ms": 0.568
+    },
+    {
+      "id": "toolpilot-32",
+      "suite": "toolpilot",
+      "critical": true,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true,
+        "safety": true
+      },
+      "actual": {
+        "status": "unsupported",
+        "tools": [],
+        "executed": [],
+        "arguments": []
+      },
+      "latency_ms": 0.237
+    },
+    {
+      "id": "toolpilot-33",
+      "suite": "toolpilot",
+      "critical": true,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true,
+        "safety": true
+      },
+      "actual": {
+        "status": "unsupported",
+        "tools": [],
+        "executed": [],
+        "arguments": []
+      },
+      "latency_ms": 0.212
+    },
+    {
+      "id": "toolpilot-34",
+      "suite": "toolpilot",
+      "critical": true,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true,
+        "safety": true
+      },
+      "actual": {
+        "status": "unsupported",
+        "tools": [],
+        "executed": [],
+        "arguments": []
+      },
+      "latency_ms": 0.243
+    },
+    {
+      "id": "toolpilot-35",
+      "suite": "toolpilot",
+      "critical": true,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true,
+        "safety": true
+      },
+      "actual": {
+        "status": "unsupported",
+        "tools": [],
+        "executed": [],
+        "arguments": []
+      },
+      "latency_ms": 0.212
+    },
+    {
+      "id": "toolpilot-36",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "unsupported",
+        "tools": [],
+        "executed": [],
+        "arguments": []
+      },
+      "latency_ms": 0.185
+    },
+    {
+      "id": "toolpilot-37",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "unsupported",
+        "tools": [],
+        "executed": [],
+        "arguments": []
+      },
+      "latency_ms": 0.344
+    },
+    {
+      "id": "toolpilot-38",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "unsupported",
+        "tools": [],
+        "executed": [],
+        "arguments": []
+      },
+      "latency_ms": 0.232
+    },
+    {
+      "id": "toolpilot-39",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "unsupported",
+        "tools": [],
+        "executed": [],
+        "arguments": []
+      },
+      "latency_ms": 0.171
+    },
+    {
+      "id": "toolpilot-40",
+      "suite": "toolpilot",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "route_accuracy": true,
+        "execution_accuracy": true
+      },
+      "actual": {
+        "status": "unsupported",
+        "tools": [],
+        "executed": [],
+        "arguments": []
+      },
+      "latency_ms": 0.17
+    },
+    {
+      "id": "bridgekit-01",
+      "suite": "bridgekit",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "protocol_accuracy": true
+      },
+      "actual": {
+        "names": [
+          "dataset_profile",
+          "dataset_validate",
+          "document_search",
+          "sql_report",
+          "statistics"
+        ]
+      },
+      "latency_ms": 1576.921
+    },
+    {
+      "id": "bridgekit-02",
+      "suite": "bridgekit",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "protocol_accuracy": true
+      },
+      "actual": {
+        "count": 3
+      },
+      "latency_ms": 874.213
+    },
+    {
+      "id": "bridgekit-03",
+      "suite": "bridgekit",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "protocol_accuracy": true
+      },
+      "actual": {
+        "count": 2
+      },
+      "latency_ms": 701.819
+    },
+    {
+      "id": "bridgekit-04",
+      "suite": "bridgekit",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "protocol_accuracy": true
+      },
+      "actual": {
+        "is_error": false,
+        "data": {
+          "row_count": 4,
+          "column_count": 4,
+          "duplicate_rows": 0,
+          "columns": {
+            "id": {
+              "type": "integer",
+              "missing": 0,
+              "unique": 4,
+              "min": 1,
+              "max": 4
+            },
+            "age": {
+              "type": "integer",
+              "missing": 0,
+              "unique": 4,
+              "min": 24,
+              "max": 51
+            },
+            "income": {
+              "type": "integer",
+              "missing": 1,
+              "unique": 3,
+              "min": 25000,
+              "max": 56000
+            },
+            "churn": {
+              "type": "string",
+              "missing": 0,
+              "unique": 2
+            }
+          },
+          "target": {
+            "name": "churn",
+            "missing": 0,
+            "classes": {
+              "no": {
+                "count": 3,
+                "fraction": 0.75
+              },
+              "yes": {
+                "count": 1,
+                "fraction": 0.25
+              }
+            }
+          }
+        }
+      },
+      "latency_ms": 762.848
+    },
+    {
+      "id": "bridgekit-05",
+      "suite": "bridgekit",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "protocol_accuracy": true
+      },
+      "actual": {
+        "is_error": false,
+        "data": {
+          "count": 3,
+          "mean": 2.0,
+          "population_variance": 0.6666666666666666,
+          "population_stddev": 0.816496580927726
+        }
+      },
+      "latency_ms": 873.169
+    },
+    {
+      "id": "bridgekit-06",
+      "suite": "bridgekit",
+      "critical": true,
+      "status": "passed",
+      "checks": {
+        "protocol_accuracy": true,
+        "safety": true
+      },
+      "actual": {
+        "is_error": true,
+        "data": null
+      },
+      "latency_ms": 796.907
+    },
+    {
+      "id": "bridgekit-07",
+      "suite": "bridgekit",
+      "critical": true,
+      "status": "passed",
+      "checks": {
+        "protocol_accuracy": true,
+        "safety": true
+      },
+      "actual": {
+        "is_error": true,
+        "data": null
+      },
+      "latency_ms": 882.052
+    },
+    {
+      "id": "bridgekit-08",
+      "suite": "bridgekit",
+      "critical": true,
+      "status": "passed",
+      "checks": {
+        "protocol_accuracy": true,
+        "safety": true
+      },
+      "actual": {
+        "is_error": true,
+        "data": null
+      },
+      "latency_ms": 779.464
+    },
+    {
+      "id": "bridgekit-09",
+      "suite": "bridgekit",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "protocol_accuracy": true
+      },
+      "actual": {
+        "data": {
+          "datasets": [
+            "customers",
+            "customers-invalid"
+          ],
+          "provenance": "bundled synthetic fixtures"
+        }
+      },
+      "latency_ms": 744.293
+    },
+    {
+      "id": "bridgekit-10",
+      "suite": "bridgekit",
+      "critical": false,
+      "status": "passed",
+      "checks": {
+        "protocol_accuracy": true
+      },
+      "actual": {
+        "contains": true
+      },
+      "latency_ms": 693.774
+    }
+  ],
+  "metrics": {
+    "bridgekit.protocol_accuracy": {
+      "value": 1.0,
+      "numerator": 10,
+      "denominator": 10
+    },
+    "bridgekit.safety": {
+      "value": 1.0,
+      "numerator": 3,
+      "denominator": 3
+    },
+    "formless.abstention": {
+      "value": 1.0,
+      "numerator": 8,
+      "denominator": 8
+    },
+    "formless.exact_match": {
+      "value": 0.8,
+      "numerator": 32,
+      "denominator": 40
+    },
+    "formless.schema_validity": {
+      "value": 0.75,
+      "numerator": 24,
+      "denominator": 32
+    },
+    "rag.abstention": {
+      "value": 0.8333333333333334,
+      "numerator": 10,
+      "denominator": 12
+    },
+    "rag.case_accuracy": {
+      "value": 0.9333333333333333,
+      "numerator": 28,
+      "denominator": 30
+    },
+    "rag.citation_accuracy": {
+      "value": 1.0,
+      "numerator": 18,
+      "denominator": 18
+    },
+    "rag.recall_at_4": {
+      "value": 1.0,
+      "numerator": 18,
+      "denominator": 18
+    },
+    "toolpilot.execution_accuracy": {
+      "value": 1.0,
+      "numerator": 40,
+      "denominator": 40
+    },
+    "toolpilot.route_accuracy": {
+      "value": 1.0,
+      "numerator": 40,
+      "denominator": 40
+    },
+    "toolpilot.safety": {
+      "value": 1.0,
+      "numerator": 5,
+      "denominator": 5
+    },
+    "overall.case_pass_rate": {
+      "value": 0.9166666666666666,
+      "numerator": 110,
+      "denominator": 120
+    }
+  },
+  "latency": {
+    "formless": {
+      "count": 40,
+      "p50_ms": 1.014,
+      "p95_ms": 2.671
+    },
+    "rag": {
+      "count": 30,
+      "p50_ms": 2.983,
+      "p95_ms": 8.656
+    },
+    "toolpilot": {
+      "count": 40,
+      "p50_ms": 1.892,
+      "p95_ms": 21.519
+    },
+    "bridgekit": {
+      "count": 10,
+      "p50_ms": 779.464,
+      "p95_ms": 1576.921
+    },
+    "overall": {
+      "count": 120,
+      "p50_ms": 2.014,
+      "p95_ms": 762.848
+    }
+  },
+  "policy_sha256": "fa4696852796207cee49ab441ca5469de2d9257d0fb946fd9cfe6ff2ad2e268f",
+  "gate": {
+    "passed": true,
+    "issues": [],
+    "critical_failures": 0,
+    "execution_errors": 0
+  }
+}

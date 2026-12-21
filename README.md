@@ -1,6 +1,6 @@
 # Build Until Hired — AI Engineer Edition
 
-Python projects for dataset profiling, validation, vector retrieval, local dataset management, structured LLM output, tool calling and MCP. All sample data is synthetic. The Day 01–04 CLI uses the Python 3.10+ standard library.
+Python projects for dataset profiling, validation, vector retrieval, local dataset management, structured LLM output, tool calling, MCP and evaluation release gates. All sample data is synthetic. The Day 01–04 CLI uses the Python 3.10+ standard library.
 
 | Day | Project | Practice | Workbook |
 | --- | --- | --- | --- |
@@ -17,6 +17,7 @@ Python projects for dataset profiling, validation, vector retrieval, local datas
 | 11 | [SourceLens](docs/11-mini-rag-system/README.md) | Ask local documents and inspect cited evidence | [Day 11 workbook](docs/11-mini-rag-system/WORKBOOK.md) |
 | 12 | [ToolPilot](docs/12-tool-calling-ai-agent/README.md) | Route to typed, read-only tools and inspect traces | [Day 12 workbook](docs/12-tool-calling-ai-agent/WORKBOOK.md) |
 | 13 | [BridgeKit](docs/13-mcp-server/README.md) | Expose existing projects through MCP stdio | [Day 13 workbook](docs/13-mcp-server/WORKBOOK.md) |
+| 14 | [ProofLab](docs/14-ai-evaluation-release-framework/README.md) | Evaluate earlier projects with 120 benchmark cases and release gates | [Day 14 workbook](docs/14-ai-evaluation-release-framework/WORKBOOK.md) |
 
 The Day 01–04 guides each include a chart generated from the project examples, a Mermaid diagram, and guides for theory, research, implementation, testing, common mistakes, and daily assessment. Exercises, explained solutions, interview questions, and workbooks are linked from each daily README.
 

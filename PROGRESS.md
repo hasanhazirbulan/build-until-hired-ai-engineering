@@ -17,8 +17,11 @@ This page tracks what's implemented in the repository. Use each daily assessment
 | 11 | [SourceLens](docs/11-mini-rag-system/README.md) | Verify citations, test abstention, and reproduce evaluation |
 | 12 | [ToolPilot](docs/12-tool-calling-ai-agent/README.md) | Demonstrate read-only execution and rejected tool calls |
 | 13 | [BridgeKit](docs/13-mcp-server/README.md) | Run MCP discovery, call tools and reject an unsafe dataset |
+| 14 | [ProofLab](docs/14-ai-evaluation-release-framework/README.md) | Reproduce benchmark, inspect failures, and block a critical regression |
 
 ## Implementation evidence
+
+- Day 14: 120 actual benchmark cases, 110 passed (91.7%), no critical failures or execution errors; offline release gate and comparable rerun passed. All 49 framework tests passed, including Streamlit AppTest. Live Ollama not verified; personal practice remains unassessed.
 
 - Day 13: all 32 named subprocess MCP protocol subtests passed with SDK 1.29.0; five tools, three resources, two prompts. No remote/third-party host tested.
 - Day 12: 23 local tests passed; six of six offline fixture routes/statuses matched. Live Ollama not tested.

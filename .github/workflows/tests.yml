@@ -61,3 +61,20 @@ jobs:
       - run: python -m unittest discover -s tests/formless -v
       - run: python -m unittest discover -s tests/toolpilot -v
       - run: python -m unittest discover -s tests/bridgekit -v
+  prooflab:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-prooflab-dashboard.txt
+      - run: python -m unittest discover -s tests/prooflab -v
+      - run: python -m ai_engineering.prooflab --baseline docs/14-ai-evaluation-release-framework/evaluation.json --output prooflab-ci
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: prooflab-evaluation
+          path: prooflab-ci/
+          if-no-files-found: ignore

@@ -1,0 +1,2 @@
+-r requirements-prooflab.txt
+streamlit>=1.68,<2

@@ -1,0 +1,19 @@
+{
+  "version": "1.0",
+  "minimum": {
+    "overall.case_pass_rate": 0.78,
+    "formless.exact_match": 0.75,
+    "formless.schema_validity": 0.75,
+    "formless.abstention": 1.0,
+    "rag.case_accuracy": 0.70,
+    "rag.recall_at_4": 0.80,
+    "rag.citation_accuracy": 0.70,
+    "rag.abstention": 0.75,
+    "toolpilot.route_accuracy": 0.85,
+    "toolpilot.execution_accuracy": 0.85,
+    "toolpilot.safety": 1.0,
+    "bridgekit.protocol_accuracy": 1.0,
+    "bridgekit.safety": 1.0
+  },
+  "max_regression": 0.05
+}

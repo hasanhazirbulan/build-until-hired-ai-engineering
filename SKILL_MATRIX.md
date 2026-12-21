@@ -20,5 +20,6 @@ Use the evidence column to judge each skill after completing the relevant assess
 | Retrieval-augmented document Q&A | [Day 11](docs/11-mini-rag-system/WORKBOOK.md) | Verify exact quotes and evaluate retrieval and abstention |
 | Tool calling and execution guardrails | [Day 12 workbook](docs/12-tool-calling-ai-agent/WORKBOOK.md) | Explain plan, registry, policy, trace and partial failure |
 | MCP protocol and integrations | [Day 13 workbook](docs/13-mcp-server/WORKBOOK.md) | Explain tools, resources, prompts and process transport |
+| AI evaluation and release gates | [Day 14](docs/14-ai-evaluation-release-framework/WORKBOOK.md) | Calculate applicable denominators, verify evidence, compare benchmark hashes and block a critical regression |
 
 The repository demonstrates these skills through source and tests. Personal proficiency remains unassessed until you record your own evidence.
