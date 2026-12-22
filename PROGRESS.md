@@ -18,8 +18,11 @@ This page tracks what's implemented in the repository. Use each daily assessment
 | 12 | [ToolPilot](docs/12-tool-calling-ai-agent/README.md) | Demonstrate read-only execution and rejected tool calls |
 | 13 | [BridgeKit](docs/13-mcp-server/README.md) | Run MCP discovery, call tools and reject an unsafe dataset |
 | 14 | [ProofLab](docs/14-ai-evaluation-release-framework/README.md) | Reproduce benchmark, inspect failures, and block a critical regression |
+| 15 | [ModelBench](docs/15-classical-ml-modelbench/README.md) | Reproduce the baseline, check fold isolation, and explain the operating threshold |
 
 ## Implementation evidence
+
+- Day 15 passed all 34 local cases. On the bundled synthetic run the selected random forest scored 0.909 holdout F1 and 0.987 ROC-AUC.
 
 - Day 14: 120 actual benchmark cases, 110 passed (91.7%), no critical failures or execution errors; offline release gate and comparable rerun passed. All 49 framework tests passed, including Streamlit AppTest. Live Ollama not verified; personal practice remains unassessed.
 

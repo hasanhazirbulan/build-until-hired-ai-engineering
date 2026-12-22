@@ -18,6 +18,7 @@ Python projects for dataset profiling, validation, vector retrieval, local datas
 | 12 | [ToolPilot](docs/12-tool-calling-ai-agent/README.md) | Route to typed, read-only tools and inspect traces | [Day 12 workbook](docs/12-tool-calling-ai-agent/WORKBOOK.md) |
 | 13 | [BridgeKit](docs/13-mcp-server/README.md) | Expose existing projects through MCP stdio | [Day 13 workbook](docs/13-mcp-server/WORKBOOK.md) |
 | 14 | [ProofLab](docs/14-ai-evaluation-release-framework/README.md) | Evaluate earlier projects with 120 benchmark cases and release gates | [Day 14 workbook](docs/14-ai-evaluation-release-framework/WORKBOOK.md) |
+| 15 | [ModelBench](docs/15-classical-ml-modelbench/README.md) | Compare classical classifiers and evaluate the winner on holdout | [Day 15 workbook](docs/15-classical-ml-modelbench/WORKBOOK.md) |
 
 The Day 01–04 guides each include a chart generated from the project examples, a Mermaid diagram, and guides for theory, research, implementation, testing, common mistakes, and daily assessment. Exercises, explained solutions, interview questions, and workbooks are linked from each daily README.
 

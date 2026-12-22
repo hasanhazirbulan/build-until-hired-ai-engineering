@@ -21,5 +21,6 @@ Use the evidence column to judge each skill after completing the relevant assess
 | Tool calling and execution guardrails | [Day 12 workbook](docs/12-tool-calling-ai-agent/WORKBOOK.md) | Explain plan, registry, policy, trace and partial failure |
 | MCP protocol and integrations | [Day 13 workbook](docs/13-mcp-server/WORKBOOK.md) | Explain tools, resources, prompts and process transport |
 | AI evaluation and release gates | [Day 14](docs/14-ai-evaluation-release-framework/WORKBOOK.md) | Calculate applicable denominators, verify evidence, compare benchmark hashes and block a critical regression |
+| Classical ML model selection | [Day 15](docs/15-classical-ml-modelbench/WORKBOOK.md) | Trace fold-local preprocessing, threshold selection, and holdout evaluation |
 
 The repository demonstrates these skills through source and tests. Personal proficiency remains unassessed until you record your own evidence.
