@@ -19,8 +19,12 @@ This page tracks what's implemented in the repository. Use each daily assessment
 | 13 | [BridgeKit](docs/13-mcp-server/README.md) | Run MCP discovery, call tools and reject an unsafe dataset |
 | 14 | [ProofLab](docs/14-ai-evaluation-release-framework/README.md) | Reproduce benchmark, inspect failures, and block a critical regression |
 | 15 | [ModelBench](docs/15-classical-ml-modelbench/README.md) | Reproduce the baseline, check fold isolation, and explain the operating threshold |
+| 16 | [PriceLens](docs/16-regression-pricelens/README.md) | Reconcile interval coverage and compare validation MAE |
+| 17 | [FeatureForge](docs/17-feature-engineering-featureforge/README.md) | Trace derived columns and assess changes in validation F1 |
 
 ## Implementation evidence
+
+- Days 16 and 17 passed 73 local tests. All 34 ModelBench regression tests also passed in the same run.
 
 - Day 15 passed all 34 local cases. On the bundled synthetic run the selected random forest scored 0.909 holdout F1 and 0.987 ROC-AUC.
 

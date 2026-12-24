@@ -22,5 +22,7 @@ Use the evidence column to judge each skill after completing the relevant assess
 | MCP protocol and integrations | [Day 13 workbook](docs/13-mcp-server/WORKBOOK.md) | Explain tools, resources, prompts and process transport |
 | AI evaluation and release gates | [Day 14](docs/14-ai-evaluation-release-framework/WORKBOOK.md) | Calculate applicable denominators, verify evidence, compare benchmark hashes and block a critical regression |
 | Classical ML model selection | [Day 15](docs/15-classical-ml-modelbench/WORKBOOK.md) | Trace fold-local preprocessing, threshold selection, and holdout evaluation |
+| Regression and split-conformal calibration | [Day 16](docs/16-regression-pricelens/WORKBOOK.md) | Explain fit, calibration, and holdout separation and reproduce coverage |
+| Feature engineering and selection | [Day 17](docs/17-feature-engineering-featureforge/WORKBOOK.md) | Verify fold-local transformations and compare feature sets |
 
 The repository demonstrates these skills through source and tests. Personal proficiency remains unassessed until you record your own evidence.
