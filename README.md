@@ -21,6 +21,7 @@ Python projects for dataset profiling, validation, vector retrieval, local datas
 | 15 | [ModelBench](docs/15-classical-ml-modelbench/README.md) | Compare classical classifiers and evaluate the winner on holdout | [Day 15 workbook](docs/15-classical-ml-modelbench/WORKBOOK.md) |
 | 16 | [PriceLens](docs/16-regression-pricelens/README.md) | Compare regressors and calibrate price prediction intervals | [Day 16 workbook](docs/16-regression-pricelens/WORKBOOK.md) |
 | 17 | [FeatureForge](docs/17-feature-engineering-featureforge/README.md) | Compare raw, engineered, and selected features within shared folds | [Day 17 workbook](docs/17-feature-engineering-featureforge/WORKBOOK.md) |
+| 18 | [TuneLab](docs/18-hyperparameter-optimization-tunelab/README.md) | Compare hyperparameter searches and resume SQLite studies | [Day 18 workbook](docs/18-hyperparameter-optimization-tunelab/WORKBOOK.md) |
 
 The Day 01–04 guides each include a chart generated from the project examples, a Mermaid diagram, and guides for theory, research, implementation, testing, common mistakes, and daily assessment. Exercises, explained solutions, interview questions, and workbooks are linked from each daily README.
 

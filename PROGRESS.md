@@ -21,8 +21,11 @@ This page tracks what's implemented in the repository. Use each daily assessment
 | 15 | [ModelBench](docs/15-classical-ml-modelbench/README.md) | Reproduce the baseline, check fold isolation, and explain the operating threshold |
 | 16 | [PriceLens](docs/16-regression-pricelens/README.md) | Reconcile interval coverage and compare validation MAE |
 | 17 | [FeatureForge](docs/17-feature-engineering-featureforge/README.md) | Trace derived columns and assess changes in validation F1 |
+| 18 | [TuneLab](docs/18-hyperparameter-optimization-tunelab/README.md) | Resume a checkpoint and compare validation scores against runtime |
 
 ## Implementation evidence
+
+- Day 18 passed 43 local tests. Together with Days 15–17, 150 tests passed. The documented synthetic demo completed 90 search attempts and resumed after an initial checkpoint.
 
 - Days 16 and 17 passed 73 local tests. All 34 ModelBench regression tests also passed in the same run.
 
