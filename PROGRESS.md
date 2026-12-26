@@ -22,8 +22,11 @@ This page tracks what's implemented in the repository. Use each daily assessment
 | 16 | [PriceLens](docs/16-regression-pricelens/README.md) | Reconcile interval coverage and compare validation MAE |
 | 17 | [FeatureForge](docs/17-feature-engineering-featureforge/README.md) | Trace derived columns and assess changes in validation F1 |
 | 18 | [TuneLab](docs/18-hyperparameter-optimization-tunelab/README.md) | Resume a checkpoint and compare validation scores against runtime |
+| 19 | [ClusterScope](docs/19-customer-segmentation-clusterscope/README.md) | Reproduce RFM, compare clusters, and interpret noise and stability |
 
 ## Implementation evidence
+
+- Day 19 passed 44 local tests. Together with Days 15–18, 194 tests passed. The demo compares five algorithms on 2,500 synthetic customers.
 
 - Day 18 passed 43 local tests. Together with Days 15–17, 150 tests passed. The documented synthetic demo completed 90 search attempts and resumed after an initial checkpoint.
 

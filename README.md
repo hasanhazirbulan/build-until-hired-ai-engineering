@@ -22,6 +22,7 @@ Python projects for dataset profiling, validation, vector retrieval, local datas
 | 16 | [PriceLens](docs/16-regression-pricelens/README.md) | Compare regressors and calibrate price prediction intervals | [Day 16 workbook](docs/16-regression-pricelens/WORKBOOK.md) |
 | 17 | [FeatureForge](docs/17-feature-engineering-featureforge/README.md) | Compare raw, engineered, and selected features within shared folds | [Day 17 workbook](docs/17-feature-engineering-featureforge/WORKBOOK.md) |
 | 18 | [TuneLab](docs/18-hyperparameter-optimization-tunelab/README.md) | Compare hyperparameter searches and resume SQLite studies | [Day 18 workbook](docs/18-hyperparameter-optimization-tunelab/WORKBOOK.md) |
+| 19 | [ClusterScope](docs/19-customer-segmentation-clusterscope/README.md) | Compare customer clusters, noise, and stability | [Day 19 workbook](docs/19-customer-segmentation-clusterscope/WORKBOOK.md) |
 
 The Day 01–04 guides each include a chart generated from the project examples, a Mermaid diagram, and guides for theory, research, implementation, testing, common mistakes, and daily assessment. Exercises, explained solutions, interview questions, and workbooks are linked from each daily README.
 

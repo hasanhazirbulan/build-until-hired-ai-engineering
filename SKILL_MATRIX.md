@@ -25,5 +25,6 @@ Use the evidence column to judge each skill after completing the relevant assess
 | Regression and split-conformal calibration | [Day 16](docs/16-regression-pricelens/WORKBOOK.md) | Explain fit, calibration, and holdout separation and reproduce coverage |
 | Feature engineering and selection | [Day 17](docs/17-feature-engineering-featureforge/WORKBOOK.md) | Verify fold-local transformations and compare feature sets |
 | Hyperparameter search and experiment tracking | [Day 18](docs/18-hyperparameter-optimization-tunelab/WORKBOOK.md) | Compare fixed attempt budgets, verify resume compatibility, and explain final holdout evaluation |
+| Unsupervised clustering and segmentation | [Day 19](docs/19-customer-segmentation-clusterscope/WORKBOOK.md) | Explain RFM, compare internal scores and noise counts, and check subsample stability |
 
 The repository demonstrates these skills through source and tests. Personal proficiency remains unassessed until you record your own evidence.
