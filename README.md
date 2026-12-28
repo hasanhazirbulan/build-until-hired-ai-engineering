@@ -23,6 +23,8 @@ Python projects for dataset profiling, validation, vector retrieval, local datas
 | 17 | [FeatureForge](docs/17-feature-engineering-featureforge/README.md) | Compare raw, engineered, and selected features within shared folds | [Day 17 workbook](docs/17-feature-engineering-featureforge/WORKBOOK.md) |
 | 18 | [TuneLab](docs/18-hyperparameter-optimization-tunelab/README.md) | Compare hyperparameter searches and resume SQLite studies | [Day 18 workbook](docs/18-hyperparameter-optimization-tunelab/WORKBOOK.md) |
 | 19 | [ClusterScope](docs/19-customer-segmentation-clusterscope/README.md) | Compare customer clusters, noise, and stability | [Day 19 workbook](docs/19-customer-segmentation-clusterscope/WORKBOOK.md) |
+| 20 | [AnomalyWatch](docs/20-anomaly-detection-anomalywatch/README.md) | Score chronological anomalies with validation-only cutoffs | [Day 20 workbook](docs/20-anomaly-detection-anomalywatch/WORKBOOK.md) |
+| 21 | [ExplainML](docs/21-explainable-ai-explainml/README.md) | Inspect global, local, and what-if model explanations | [Day 21 workbook](docs/21-explainable-ai-explainml/WORKBOOK.md) |
 
 The Day 01–04 guides each include a chart generated from the project examples, a Mermaid diagram, and guides for theory, research, implementation, testing, common mistakes, and daily assessment. Exercises, explained solutions, interview questions, and workbooks are linked from each daily README.
 

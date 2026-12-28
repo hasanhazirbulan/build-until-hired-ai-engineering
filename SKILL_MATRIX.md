@@ -26,5 +26,7 @@ Use the evidence column to judge each skill after completing the relevant assess
 | Feature engineering and selection | [Day 17](docs/17-feature-engineering-featureforge/WORKBOOK.md) | Verify fold-local transformations and compare feature sets |
 | Hyperparameter search and experiment tracking | [Day 18](docs/18-hyperparameter-optimization-tunelab/WORKBOOK.md) | Compare fixed attempt budgets, verify resume compatibility, and explain final holdout evaluation |
 | Unsupervised clustering and segmentation | [Day 19](docs/19-customer-segmentation-clusterscope/WORKBOOK.md) | Explain RFM, compare internal scores and noise counts, and check subsample stability |
+| Chronological anomaly detection | [Day 20](docs/20-anomaly-detection-anomalywatch/WORKBOOK.md) | Audit temporal isolation and choose validation-only cutoffs |
+| Global and local model interpretability | [Day 21](docs/21-explainable-ai-explainml/WORKBOOK.md) | Verify SHAP additivity and distinguish importance, response curves, and scenarios |
 
 The repository demonstrates these skills through source and tests. Personal proficiency remains unassessed until you record your own evidence.

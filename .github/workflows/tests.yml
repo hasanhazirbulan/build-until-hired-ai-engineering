@@ -114,3 +114,12 @@ jobs:
           python-version: '3.12'
       - run: python -m pip install -r requirements-clusterscope.txt
       - run: python -m pytest tests/clusterscope -q
+  anomaly-explain:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install -r requirements-interpretability.txt
+      - run: python -m pytest tests/anomalywatch tests/explainml -q

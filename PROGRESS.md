@@ -23,8 +23,12 @@ This page tracks what's implemented in the repository. Use each daily assessment
 | 17 | [FeatureForge](docs/17-feature-engineering-featureforge/README.md) | Trace derived columns and assess changes in validation F1 |
 | 18 | [TuneLab](docs/18-hyperparameter-optimization-tunelab/README.md) | Resume a checkpoint and compare validation scores against runtime |
 | 19 | [ClusterScope](docs/19-customer-segmentation-clusterscope/README.md) | Reproduce RFM, compare clusters, and interpret noise and stability |
+| 20 | [AnomalyWatch](docs/20-anomaly-detection-anomalywatch/README.md) | Compare detectors under a shared temporal split and operating point |
+| 21 | [ExplainML](docs/21-explainable-ai-explainml/README.md) | Reconcile SHAP contributions and compare local and global explanations |
 
 ## Implementation evidence
+
+- Days 20 and 21 passed 91 new local tests. The combined Day 15–21 run passed 285 tests.
 
 - Day 19 passed 44 local tests. Together with Days 15–18, 194 tests passed. The demo compares five algorithms on 2,500 synthetic customers.
 

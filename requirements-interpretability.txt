@@ -1,0 +1,2 @@
+-r requirements-modelbench.txt
+shap>=0.48,<1
