@@ -25,6 +25,7 @@ This page tracks what's implemented in the repository. Use each daily assessment
 | 19 | [ClusterScope](docs/19-customer-segmentation-clusterscope/README.md) | Reproduce RFM, compare clusters, and interpret noise and stability |
 | 20 | [AnomalyWatch](docs/20-anomaly-detection-anomalywatch/README.md) | Compare detectors under a shared temporal split and operating point |
 | 21 | [ExplainML](docs/21-explainable-ai-explainml/README.md) | Reconcile SHAP contributions and compare local and global explanations |
+| 22 | [TensorLab](docs/22-pytorch-tensorlab/README.md) | Reproduce broadcasting, storage, precision, and CPU timing experiments |
 
 ## Implementation evidence
 

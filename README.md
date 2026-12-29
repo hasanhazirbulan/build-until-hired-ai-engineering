@@ -25,6 +25,7 @@ Python projects for dataset profiling, validation, vector retrieval, local datas
 | 19 | [ClusterScope](docs/19-customer-segmentation-clusterscope/README.md) | Compare customer clusters, noise, and stability | [Day 19 workbook](docs/19-customer-segmentation-clusterscope/WORKBOOK.md) |
 | 20 | [AnomalyWatch](docs/20-anomaly-detection-anomalywatch/README.md) | Score chronological anomalies with validation-only cutoffs | [Day 20 workbook](docs/20-anomaly-detection-anomalywatch/WORKBOOK.md) |
 | 21 | [ExplainML](docs/21-explainable-ai-explainml/README.md) | Inspect global, local, and what-if model explanations | [Day 21 workbook](docs/21-explainable-ai-explainml/WORKBOOK.md) |
+| 22 | [TensorLab](docs/22-pytorch-tensorlab/README.md) | Inspect broadcasting, tensor views, dtype precision, and runtime | [Day 22 workbook](docs/22-pytorch-tensorlab/WORKBOOK.md) |
 
 The Day 01–04 guides each include a chart generated from the project examples, a Mermaid diagram, and guides for theory, research, implementation, testing, common mistakes, and daily assessment. Exercises, explained solutions, interview questions, and workbooks are linked from each daily README.
 

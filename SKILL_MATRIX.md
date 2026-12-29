@@ -28,5 +28,6 @@ Use the evidence column to judge each skill after completing the relevant assess
 | Unsupervised clustering and segmentation | [Day 19](docs/19-customer-segmentation-clusterscope/WORKBOOK.md) | Explain RFM, compare internal scores and noise counts, and check subsample stability |
 | Chronological anomaly detection | [Day 20](docs/20-anomaly-detection-anomalywatch/WORKBOOK.md) | Audit temporal isolation and choose validation-only cutoffs |
 | Global and local model interpretability | [Day 21](docs/21-explainable-ai-explainml/WORKBOOK.md) | Verify SHAP additivity and distinguish importance, response curves, and scenarios |
+| PyTorch tensor fundamentals | [Day 22](docs/22-pytorch-tensorlab/WORKBOOK.md) | Predict broadcast shapes and strides, explain rounding, and interpret synchronized timings |
 
 The repository demonstrates these skills through source and tests. Personal proficiency remains unassessed until you record your own evidence.
